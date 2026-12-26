@@ -1,0 +1,46 @@
+
+name: StarCraft iPad Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Build StarCraftPad
+    runs-on: macos-15
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: List schemes
+        run: |
+          xcodebuild -list \
+            -project Platforms/iPadApp/StarCraftPad.xcodeproj
+
+      - name: Build iPad Simulator
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Platforms/iPadApp/StarCraftPad.xcodeproj \
+            -scheme StarCraftPad \
+            -sdk iphonesimulator \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build | tee build.log
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarCraft-iPad-Build-Logs
+          path: build.log
+          if-no-files-found: ignore
