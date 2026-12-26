@@ -47,7 +47,8 @@ struct MapCanvasView: UIViewRepresentable {
         let host: GameHost
         init(host: GameHost) { self.host = host }
 
-        @objc func longPress(_ recognizer: UILongPressGestureRecognizer) {
+        /// UIKit 手势动作在主线程派发；显式 MainActor 隔离以同步调用 @MainActor 的 GameHost.handleTouch。
+        @MainActor @objc func longPress(_ recognizer: UILongPressGestureRecognizer) {
             guard recognizer.state == .began, let view = recognizer.view else { return }
             let p = recognizer.location(in: view)
             host.handleTouch([.longPressRecognized(at: ScreenPoint(x: p.x, y: p.y))])
