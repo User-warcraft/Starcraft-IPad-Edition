@@ -2,9 +2,20 @@
 # Swift build artifacts
 .build/
 **/.build/
+**/.build_verify/
 .swiftpm/
 DerivedData/
 *.xcuserstate
+*.xcarchive/
+*.dSYM/
+
+# Packaged builds and extracted artifacts
+*.app/
+*.ipa
+*.zip
+*.dylib
+PkgInfo
+StarCraft-iPad-Simulator-App/
 
 # Xcode user data
 xcuserdata/

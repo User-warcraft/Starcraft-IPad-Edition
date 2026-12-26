@@ -22,10 +22,12 @@ jobs:
 
       - name: Show environment
         run: |
+          echo "=== Commit ==="
+          git rev-parse HEAD
           echo "=== macOS ==="
           sw_vers
           echo "=== Xcode ==="
-          xcodebuild -version
+          xcodebuild -version | tee xcode-version.log
           echo "=== Swift ==="
           swift --version
 
@@ -55,6 +57,12 @@ jobs:
             -project Platforms/iPadApp/StarCraftPad.xcodeproj \
             2>&1 | tee project-list.log
 
+      - name: Run SwiftPM unit tests
+        run: |
+          set -o pipefail
+          swift test --package-path SharedCore 2>&1 | tee test-sharedcore.log
+          swift test --package-path Platforms/SharedPresentation 2>&1 | tee test-sharedpresentation.log
+
       - name: Build iPad Simulator
         run: |
           set -o pipefail
@@ -67,16 +75,6 @@ jobs:
             -derivedDataPath "$RUNNER_TEMP/StarCraftDerivedData" \
             CODE_SIGNING_ALLOWED=NO \
             build 2>&1 | tee build.log
-
-      - name: Upload build logs
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: StarCraft-iPad-Build-Logs
-          path: |
-            project-list.log
-            build.log
-          if-no-files-found: warn
 
       - name: Verify and stage simulator app bundle
         if: success()
@@ -94,6 +92,20 @@ jobs:
           test -d "$APP_PATH"
           test -f "$APP_PATH/Info.plist"
           test -f "$APP_PATH/StarCraftPad"
+          BUNDLE_ID="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP_PATH/Info.plist")"
+          PLATFORM="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleSupportedPlatforms:0' "$APP_PATH/Info.plist")"
+          echo "CFBundleIdentifier: $BUNDLE_ID"
+          echo "CFBundleSupportedPlatforms[0]: $PLATFORM"
+          if [ "$BUNDLE_ID" != "com.project.starcraftpad" ]; then
+            echo "::error::Unexpected CFBundleIdentifier: $BUNDLE_ID"
+            exit 1
+          fi
+          if [ "$PLATFORM" != "iPhoneSimulator" ]; then
+            echo "::error::Unexpected simulator platform: $PLATFORM"
+            exit 1
+          fi
+          echo "=== Executable architecture ==="
+          file "$APP_PATH/StarCraftPad"
           echo "=== Bundle contents ==="
           ls -la "$APP_PATH"
           # upload-artifact@v4 strips the specified directory root, so upload the
@@ -107,6 +119,48 @@ jobs:
           test -f "$STAGE_DIR/StarCraftPad.app/StarCraftPad"
           echo "=== Staged artifact root ==="
           ls -la "$STAGE_DIR"
+          # --keepParent preserves the StarCraftPad.app/ directory inside the ZIP.
+          ZIP_PATH="$RUNNER_TEMP/StarCraftPad-Simulator.zip"
+          rm -f "$ZIP_PATH"
+          ditto -c -k --keepParent "$STAGE_DIR/StarCraftPad.app" "$ZIP_PATH"
+          unzip -tq "$ZIP_PATH"
+          unzip -l "$ZIP_PATH" | grep 'StarCraftPad.app/Info.plist'
+          echo "ZIP_PATH=$ZIP_PATH" >> "$GITHUB_ENV"
+          echo "=== Simulator ZIP ==="
+          ls -lh "$ZIP_PATH"
+          shasum -a 256 "$ZIP_PATH"
+
+      - name: Generate build report
+        if: always()
+        run: |
+          set -euo pipefail
+          REPORT="build-report.md"
+          {
+            echo "# StarCraft iPad Edition — Simulator Build Report"
+            echo ""
+            echo "- Commit SHA: $(git rev-parse HEAD)"
+            echo "- Workflow Run: $GITHUB_RUN_ID / attempt $GITHUB_RUN_ATTEMPT"
+            echo "- Xcode: $(cat xcode-version.log 2>/dev/null | tr '\n' ' ')"
+            echo "- macOS: $(sw_vers -productName) $(sw_vers -productVersion) ($(sw_vers -buildVersion))"
+            echo "- Swift: $(swift --version 2>&1 | head -n 1)"
+            echo "- Simulator Build Result: ${{ job.status }}"
+            echo ""
+            echo "## Unit Tests"
+            echo "- SharedCore: $(grep -E 'Executed [0-9]+ tests' test-sharedcore.log 2>/dev/null | tail -n 1 || echo 'not run')"
+            echo "- SharedPresentation: $(grep -E 'Executed [0-9]+ tests' test-sharedpresentation.log 2>/dev/null | tail -n 1 || echo 'not run')"
+            echo ""
+            echo "## Artifacts"
+            if [ -n "${ZIP_PATH:-}" ] && [ -f "$ZIP_PATH" ]; then
+              echo "- StarCraftPad-Simulator.zip: $(stat -f%z "$ZIP_PATH") bytes, SHA256 $(shasum -a 256 "$ZIP_PATH" | awk '{print $1}')"
+            else
+              echo "- StarCraftPad-Simulator.zip: NOT PRODUCED"
+            fi
+            if [ -f "$RUNNER_TEMP/StarCraftArtifactStage/StarCraftPad.app/StarCraftPad.debug.dylib" ]; then
+              echo "- StarCraftPad.app/StarCraftPad.debug.dylib: $(stat -f%z "$RUNNER_TEMP/StarCraftArtifactStage/StarCraftPad.app/StarCraftPad.debug.dylib") bytes"
+            fi
+            echo "- Full bundle content is available in StarCraft-iPad-Simulator-App artifact."
+          } > "$REPORT"
+          cat "$REPORT"
 
       - name: Upload simulator app
         if: success()
@@ -116,3 +170,32 @@ jobs:
           path: ${{ runner.temp }}/StarCraftArtifactStage
           include-hidden-files: true
           if-no-files-found: error
+
+      - name: Upload simulator ZIP
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarCraftPad-Simulator.zip
+          path: ${{ env.ZIP_PATH }}
+          if-no-files-found: error
+
+      - name: Upload build report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarCraft-iPad-Build-Report
+          path: build-report.md
+          if-no-files-found: warn
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarCraft-iPad-Build-Logs
+          path: |
+            project-list.log
+            xcode-version.log
+            build.log
+            test-sharedcore.log
+            test-sharedpresentation.log
+          if-no-files-found: warn
