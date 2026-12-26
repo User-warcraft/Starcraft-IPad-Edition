@@ -1,0 +1,261 @@
+{
+  "" : {
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SharedCoreTests-primary.dia",
+    "emit-module-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SharedCoreTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SharedCoreTests-primary-emit-module.dia",
+    "pch" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SharedCoreTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SharedCoreTests-primary.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\DerivedSources\\test_anchor.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\test_anchor~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\AllRacesContentTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesContentTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\AllRacesDeterminismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesDeterminismTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\AllRacesSystemsTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\AllRacesSystemsTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\DataLoaderTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\DeterminismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\DeterministicFingerprint.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\EconomyTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\EconomyTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\MapLoaderTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapLoaderTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\MapTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MapTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\MovementTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\MovementTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\PathfindingTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PathfindingTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\PerformanceTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\PerformanceTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase2DeterminismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase2DeterminismTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase3ContentTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3ContentTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase3DeterminismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3DeterminismTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase3SystemsTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3SystemsTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase3TestSupport.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase3TestSupport~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase4ComprehensiveTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4ComprehensiveTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase4MechanismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4MechanismTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase4TestSupport.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase4TestSupport~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase5ComprehensiveTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5ComprehensiveTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase5MechanismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5MechanismTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\Phase5TestSupport.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\Phase5TestSupport~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\SimulationTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SimulationTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\SpatialTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\SpatialTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\StateTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\StateTests~partial.swiftmodule"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\TerrainTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\TerrainTests~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,40 @@
+﻿swift.exe : Building for debugging...
+所在位置 C:\WorkBuddy\Starcraft IPad Edition\Tools\export_frames.ps1:10 字符: 1
++ & $script:SwiftExe run -j 1 FrameExporter "$root\Data" "$root\Documen ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Building for debugging...:String) 
+    [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Computing dependencies]
+[Pre-planning 1鈥?鈥?6]
+[Planning deferred tasks]
+[3鈥?鈥?] SharedCore
+[4鈥?鈥?] SharedCore
+[9鈥?鈥?1] SharedPresentation
+[10鈥?鈥?2] SharedPresentation
+[13鈥?鈥?8] SharedCore
+[15鈥?鈥?9] SharedCore
+[16鈥?鈥?9] SharedCore
+[17鈥?鈥?9] SharedCore
+[19鈥?鈥?3] SharedCore
+[20鈥?鈥?3] SharedCore
+[21鈥?鈥?3] SharedCore
+[22鈥?鈥?3] SharedCore
+[23鈥?鈥?3] SharedCore
+[23鈥?鈥?5] SharedPresentation
+[24鈥?鈥?2] SharedPresentation
+[26鈥?鈥?2] SharedPresentation
+[27鈥?鈥?2] SharedPresentation
+[28鈥?鈥?2] SharedPresentation
+[29鈥?鈥?2] SharedPresentation
+[30鈥?鈥?2] SharedPresentation
+[31鈥?鈥?2] SharedPresentation
+[32鈥?鈥?3] SharedPresentation
+[34鈥?鈥?4] SharedPresentation
+[35鈥?鈥?6] FrameExporter-product
+[37鈥?鈥?8] FrameExporter-product
+[38鈥?鈥?9] FrameExporter-product
+[40鈥?鈥?1] FrameExporter-product
+Build complete! (59.53 secs)
+FrameExporter OK: wrote 6 frames, 233067 bytes -> C:/WorkBuddy/Starcraft IPad Edition/Documentation/BuildReports/phase7_frames.json

@@ -1,0 +1,30 @@
+{
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\Abilities\\VisibilitySystem.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\VisibilitySystem.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\VisibilitySystem.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\VisibilitySystem.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\VisibilitySystem.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\VisibilitySystem.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\Combat\\CombatSystem.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\CombatSystem.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\CombatSystem.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\CombatSystem.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\CombatSystem.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\CombatSystem.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\Combat\\Damage.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Damage.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Damage.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Damage.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Damage.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Damage.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\Configuration\\GameConfiguration.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\GameConfiguration.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\GameConfiguration.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\GameConfiguration.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\GameConfiguration.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p5\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\GameConfiguration.swiftdeps"
+  }
+}

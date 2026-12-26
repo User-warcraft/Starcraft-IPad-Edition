@@ -1,0 +1,4 @@
+module SharedCore {
+header "SharedCore-Swift.h"
+export *
+}

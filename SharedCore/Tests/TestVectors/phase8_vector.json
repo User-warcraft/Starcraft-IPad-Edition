@@ -1,0 +1,31 @@
+{
+  "name": "phase8_cross_platform_determinism",
+  "version": 1,
+  "tickHz": 30,
+  "map": { "width": 24, "height": 20, "defaultTerrain": "plain" },
+  "players": [0, 1],
+  "units": [
+    { "typeKey": "terran_command_center", "ownerID": 0, "x": 2, "y": 2 },
+    { "typeKey": "terran_scv", "ownerID": 0, "x": 1, "y": 2 },
+    { "typeKey": "terran_scv", "ownerID": 0, "x": 1, "y": 3 },
+    { "typeKey": "terran_marine", "ownerID": 0, "x": 3, "y": 7 },
+    { "typeKey": "terran_marine", "ownerID": 0, "x": 4, "y": 7 },
+    { "typeKey": "zerg_hatchery", "ownerID": 1, "x": 19, "y": 15 },
+    { "typeKey": "zerg_zergling", "ownerID": 1, "x": 17, "y": 14 },
+    { "typeKey": "zerg_zergling", "ownerID": 1, "x": 17, "y": 15 }
+  ],
+  "resources": [
+    { "kind": "mineral", "x": 7, "y": 2, "remaining": 1500 },
+    { "kind": "mineral", "x": 7, "y": 3, "remaining": 1500 },
+    { "kind": "gas", "x": 8, "y": 3, "remaining": 2500 }
+  ],
+  "commands": [
+    { "atTick": 1, "kind": "gather", "entityID": 2, "nodeID": 1 },
+    { "atTick": 5, "kind": "move", "entityID": 4, "to": [12, 10] },
+    { "atTick": 10, "kind": "move", "entityID": 5, "to": [12, 11] },
+    { "atTick": 30, "kind": "train", "buildingID": 1, "typeKey": "terran_scv" },
+    { "atTick": 40, "kind": "attack", "entityID": 4, "targetID": 7 }
+  ],
+  "ticks": 240,
+  "expectedFingerprint": "954fa0e28594b620"
+}

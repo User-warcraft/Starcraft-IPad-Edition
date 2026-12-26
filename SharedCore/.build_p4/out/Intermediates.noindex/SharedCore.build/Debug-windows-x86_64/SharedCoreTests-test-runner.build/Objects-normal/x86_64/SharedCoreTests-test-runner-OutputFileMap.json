@@ -1,0 +1,18 @@
+{
+  "" : {
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\SharedCoreTests-test-runner-primary.dia",
+    "emit-module-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\SharedCoreTests-test-runner-primary-emit-module.d",
+    "emit-module-diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\SharedCoreTests-test-runner-primary-emit-module.dia",
+    "pch" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\SharedCoreTests-test-runner-primary-Bridging-header.pch",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\SharedCoreTests-test-runner-primary.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\DerivedSources\\test_entry_point.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point.dia",
+    "llvm-bc" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point.bc",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point.swiftdeps",
+    "swiftmodule" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-test-runner.build\\Objects-normal\\x86_64\\test_entry_point~partial.swiftmodule"
+  }
+}

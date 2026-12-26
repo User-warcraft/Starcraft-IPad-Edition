@@ -1,0 +1,141 @@
+﻿swift.exe : Building for debugging...
+所在位置 行:674 字符: 1
++ & $script:SwiftExe test 2>&1 | Out-File -FilePath $tlog -Encoding utf ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Building for debugging...:String) 
+    [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Computing dependencies]
+[Using on-disk description]
+[1鈥?鈥?] SharedCoreTests-product
+[3鈥?鈥?] SharedCoreTests-test-runner
+[5鈥?鈥?1] SharedCoreTests-test-runner
+[7鈥?鈥?] SharedCoreTests-test-runner
+[8鈥?鈥?0] SharedCoreTests-test-runner
+[10鈥?鈥?0] SharedCoreTests-test-runner
+Build complete! (9.37 secs)
+Test Suite 'All tests' started at 2026-12-13 08:11:04.307
+
+Test Suite 'Debug-windows-x86_64.xctest' started at 2026-12-13 08:11:04.313
+
+Test Suite 'DataLoaderTests' started at 2026-12-13 08:11:04.313
+
+Test Case 'DataLoaderTests.testFileNotFound' started at 2026-12-13 08:11:04.313
+
+Test Case 'DataLoaderTests.testFileNotFound' passed (0.005 seconds)
+
+Test Case 'DataLoaderTests.testLoadConfigurationDecodeError' started at 2026-12-13 08:11:04.318
+
+Test Case 'DataLoaderTests.testLoadConfigurationDecodeError' passed (0.031 seconds)
+
+Test Case 'DataLoaderTests.testLoadConfigurationSuccess' started at 2026-12-13 08:11:04.350
+
+Test Case 'DataLoaderTests.testLoadConfigurationSuccess' passed (0.031 seconds)
+
+Test Case 'DataLoaderTests.testLoadConfigurationValidationError' started at 2026-12-13 08:11:04.381
+
+Test Case 'DataLoaderTests.testLoadConfigurationValidationError' passed (0.035 seconds)
+
+Test Case 'DataLoaderTests.testLoadPlayersDuplicateIDError' started at 2026-12-13 08:11:04.416
+
+Test Case 'DataLoaderTests.testLoadPlayersDuplicateIDError' passed (0.034 seconds)
+
+Test Case 'DataLoaderTests.testLoadPlayersEmptyError' started at 2026-12-13 08:11:04.449
+
+Test Case 'DataLoaderTests.testLoadPlayersEmptyError' passed (0.042 seconds)
+
+Test Case 'DataLoaderTests.testLoadPlayersSuccess' started at 2026-12-13 08:11:04.491
+
+Test Case 'DataLoaderTests.testLoadPlayersSuccess' passed (0.034 seconds)
+
+Test Suite 'DataLoaderTests' passed at 2026-12-13 08:11:04.525
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.211 (0.211) seconds
+
+Test Suite 'DeterminismTests' started at 2026-12-13 08:11:04.525
+
+Test Case 'DeterminismTests.testDifferentSeedDifferentResult' started at 2026-12-13 08:11:04.525
+
+Test Case 'DeterminismTests.testDifferentSeedDifferentResult' passed (0.001 seconds)
+
+Test Case 'DeterminismTests.testResetRestoresDeterministicBaseline' started at 2026-12-13 08:11:04.526
+
+Test Case 'DeterminismTests.testResetRestoresDeterministicBaseline' passed (0.0 seconds)
+
+Test Case 'DeterminismTests.testSameInputSameResult' started at 2026-12-13 08:11:04.526
+
+Test Case 'DeterminismTests.testSameInputSameResult' passed (0.0 seconds)
+
+Test Suite 'DeterminismTests' passed at 2026-12-13 08:11:04.527
+
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+
+Test Suite 'SimulationTests' started at 2026-12-13 08:11:04.527
+
+Test Case 'SimulationTests.testConfigurationValidation' started at 2026-12-13 08:11:04.527
+
+Test Case 'SimulationTests.testConfigurationValidation' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testNegativeElapsedIgnored' started at 2026-12-13 08:11:04.527
+
+Test Case 'SimulationTests.testNegativeElapsedIgnored' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testPauseAndResume' started at 2026-12-13 08:11:04.527
+
+Test Case 'SimulationTests.testPauseAndResume' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testReset' started at 2026-12-13 08:11:04.527
+
+Test Case 'SimulationTests.testReset' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testTickAdvanceByElapsedTime' started at 2026-12-13 08:11:04.528
+
+Test Case 'SimulationTests.testTickAdvanceByElapsedTime' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testTickAdvanceExplicit' started at 2026-12-13 08:11:04.528
+
+Test Case 'SimulationTests.testTickAdvanceExplicit' passed (0.116 seconds)
+
+Test Suite 'SimulationTests' passed at 2026-12-13 08:11:04.644
+
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.117 (0.117) seconds
+
+Test Suite 'StateTests' started at 2026-12-13 08:11:04.644
+
+Test Case 'StateTests.testEntityCreation' started at 2026-12-13 08:11:04.644
+
+Test Case 'StateTests.testEntityCreation' passed (0.0 seconds)
+
+Test Case 'StateTests.testEntityIDUniqueWithInjectedEntities' started at 2026-12-13 08:11:04.644
+
+Test Case 'StateTests.testEntityIDUniqueWithInjectedEntities' passed (0.001 seconds)
+
+Test Case 'StateTests.testGameStateInitialization' started at 2026-12-13 08:11:04.645
+
+Test Case 'StateTests.testGameStateInitialization' passed (0.0 seconds)
+
+Test Case 'StateTests.testPlayerInitialization' started at 2026-12-13 08:11:04.645
+
+Test Case 'StateTests.testPlayerInitialization' passed (0.0 seconds)
+
+Test Suite 'StateTests' passed at 2026-12-13 08:11:04.645
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'Debug-windows-x86_64.xctest' passed at 2026-12-13 08:11:04.646
+
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.331 (0.331) seconds
+
+Test Suite 'All tests' passed at 2026-12-13 08:11:04.646
+
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.331 (0.331) seconds
+
+鈼?Test run started.
+
+鈫?Testing Library Version: 6.4.3 (ba0861fb203553c)
+
+鈫?Target Platform: x86_64-unknown-windows-msvc
+
+鈭?Test run with 0 tests in 0 suites passed after 0.001 seconds.
+

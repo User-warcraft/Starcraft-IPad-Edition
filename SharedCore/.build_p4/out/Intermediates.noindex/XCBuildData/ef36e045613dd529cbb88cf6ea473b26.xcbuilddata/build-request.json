@@ -1,0 +1,126 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "ALL-INCLUDING-TESTS",
+      "parameters" : {
+        "action" : "build",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "hostTargetedPlatform" : null,
+          "platform" : "windows",
+          "sdk" : "C:\\Users\\System32\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.3\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+          "sdkVariant" : null,
+          "supportedArchitectures" : [
+
+          ],
+          "targetArchitecture" : "x86_64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out/Intermediates.noindex",
+          "buildProductsPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out/Products",
+          "derivedDataPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out",
+          "indexDataStoreFolderPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out",
+          "indexEnableDataStore" : false,
+          "indexPCHPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out",
+          "pchPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out/PCH"
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "ADD_TOOLCHAIN_CONCURRENCY_BACK_DEPLOY_RPATH" : "YES",
+              "ADD_TOOLCHAIN_SPAN_BACK_DEPLOY_RPATH" : "YES",
+              "CLANG_COVERAGE_MAPPING" : "NO",
+              "COLOR_DIAGNOSTICS" : "YES",
+              "DEAD_CODE_STRIPPING" : "YES",
+              "ENABLE_TESTABILITY" : "YES",
+              "LM_SKIP_METADATA_EXTRACTION" : "YES",
+              "ONLY_ACTIVE_ARCH" : "YES",
+              "OTHER_CFLAGS" : "$(inherited)",
+              "OTHER_CFLAGS[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_CPLUSPLUSFLAGS" : "$(inherited)",
+              "OTHER_CPLUSPLUSFLAGS[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_LDFLAGS" : "$(inherited) $(OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_$(LINKER_DRIVER))",
+              "OTHER_LDFLAGS[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc" : "$(inherited)",
+              "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_SWIFT_FLAGS" : "$(inherited)",
+              "OTHER_SWIFT_FLAGS[__destination_platform=YES]" : "$(inherited)",
+              "STRIP_INSTALLED_PRODUCT" : "NO",
+              "SWIFT_FORCE_STATIC_LINK_STDLIB" : "NO",
+              "TOOLCHAINS" : "swift-6.4.3-RELEASE.Asserts $(inherited)"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : true,
+  "parameters" : {
+    "action" : "build",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "hostTargetedPlatform" : null,
+      "platform" : "windows",
+      "sdk" : "C:\\Users\\System32\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.3\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+      "sdkVariant" : null,
+      "supportedArchitectures" : [
+
+      ],
+      "targetArchitecture" : "x86_64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out/Intermediates.noindex",
+      "buildProductsPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out/Products",
+      "derivedDataPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out",
+      "indexDataStoreFolderPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out",
+      "indexEnableDataStore" : false,
+      "indexPCHPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out",
+      "pchPath" : "C:/WorkBuddy/Starcraft IPad Edition/SharedCore/.build_p4/out/PCH"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ADD_TOOLCHAIN_CONCURRENCY_BACK_DEPLOY_RPATH" : "YES",
+          "ADD_TOOLCHAIN_SPAN_BACK_DEPLOY_RPATH" : "YES",
+          "CLANG_COVERAGE_MAPPING" : "NO",
+          "COLOR_DIAGNOSTICS" : "YES",
+          "DEAD_CODE_STRIPPING" : "YES",
+          "ENABLE_TESTABILITY" : "YES",
+          "LM_SKIP_METADATA_EXTRACTION" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "OTHER_CFLAGS" : "$(inherited)",
+          "OTHER_CFLAGS[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_CPLUSPLUSFLAGS" : "$(inherited)",
+          "OTHER_CPLUSPLUSFLAGS[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_LDFLAGS" : "$(inherited) $(OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_$(LINKER_DRIVER))",
+          "OTHER_LDFLAGS[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc" : "$(inherited)",
+          "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_SWIFT_FLAGS" : "$(inherited)",
+          "OTHER_SWIFT_FLAGS[__destination_platform=YES]" : "$(inherited)",
+          "STRIP_INSTALLED_PRODUCT" : "NO",
+          "SWIFT_FORCE_STATIC_LINK_STDLIB" : "NO",
+          "TOOLCHAINS" : "swift-6.4.3-RELEASE.Asserts $(inherited)"
+        }
+      }
+    }
+  },
+  "recordBuildBacktraces" : false,
+  "schedulerLaneWidthOverride" : 8,
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

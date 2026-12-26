@@ -1,0 +1,23 @@
+{
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\DataLoaderTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DataLoaderTests.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\DeterminismTests.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterminismTests.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Tests\\SharedCoreTests\\DeterministicFingerprint.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_p4\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCoreTests-p.build\\Objects-normal\\x86_64\\DeterministicFingerprint.swiftdeps"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\World\\MapRules.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\MapRules.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\MapRules.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\MapRules.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\MapRules.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\MapRules.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\World\\Spatial.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Spatial.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Spatial.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Spatial.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Spatial.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Spatial.swiftdeps"
+  },
+  "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\Sources\\SharedCore\\World\\Terrain.swift" : {
+    "const-values" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Terrain.swiftconstvalues",
+    "dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Terrain.d",
+    "diagnostics" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Terrain.dia",
+    "object" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Terrain.o",
+    "swift-dependencies" : "C:\\WorkBuddy\\Starcraft IPad Edition\\SharedCore\\.build_verify\\out\\Intermediates.noindex\\SharedCore.build\\Debug-windows-x86_64\\SharedCore-t.build\\Objects-normal\\x86_64\\Terrain.swiftdeps"
+  }
+}

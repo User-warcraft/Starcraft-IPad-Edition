@@ -1,0 +1,13 @@
+Target dependency graph (5 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'SharedCoreTests-product' in project 'SharedCore'
+➜ Explicit dependency on target 'SharedCoreTests-test-runner' in project 'SharedCore'
+➜ Explicit dependency on target 'SharedCore-product' in project 'SharedCore'
+➜ Explicit dependency on target 'SharedCore' in project 'SharedCore'
+Target 'SharedCore-product' in project 'SharedCore'
+➜ Explicit dependency on target 'SharedCore' in project 'SharedCore'
+Target 'SharedCoreTests-test-runner' in project 'SharedCore'
+➜ Explicit dependency on target 'SharedCoreTests-product' in project 'SharedCore'
+Target 'SharedCoreTests-product' in project 'SharedCore'
+➜ Explicit dependency on target 'SharedCore' in project 'SharedCore'
+Target 'SharedCore' in project 'SharedCore' (no dependencies)

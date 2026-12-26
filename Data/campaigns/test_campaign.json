@@ -1,0 +1,550 @@
+{
+  "id": "test_campaign",
+  "name": "自制测试战役",
+  "version": 1,
+  "levels": [
+    {
+      "id": "mission_01",
+      "name": "第一课：采集与增援",
+      "mapFile": "maps/test_map_06_mission01.json",
+      "description": "采集 400 矿物并存活 90 tick，验证开局触发器、周期触发器与资源条件。",
+      "humanPlayerID": 0,
+      "players": [
+        {
+          "id": 0,
+          "name": "Commander",
+          "race": "terran"
+        },
+        {
+          "id": 1,
+          "name": "Ally",
+          "race": "terran"
+        }
+      ],
+      "initialResources": [
+        {
+          "playerID": 0,
+          "minerals": 300,
+          "gas": 50,
+          "supplyCap": 20
+        }
+      ],
+      "initialUnits": [
+        {
+          "typeKey": "terran_command_center",
+          "ownerID": 0,
+          "x": 1,
+          "y": 1
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 2
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 3
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 4
+        },
+        {
+          "typeKey": "terran_marine",
+          "ownerID": 0,
+          "x": 5,
+          "y": 5
+        }
+      ],
+      "fogEnabled": true,
+      "scenario": {
+        "id": "mission_01",
+        "name": "第一课：采集与增援",
+        "humanPlayerID": 0,
+        "objectives": [
+          {
+            "id": "obj_gather",
+            "title": "采集 400 矿物",
+            "kind": {
+              "type": "collectResources",
+              "playerID": 0,
+              "minerals": 400
+            },
+            "isRequired": true
+          },
+          {
+            "id": "obj_survive",
+            "title": "存活 90 tick",
+            "kind": {
+              "type": "surviveTicks",
+              "ticks": 90
+            },
+            "isRequired": true
+          }
+        ],
+        "triggers": [
+          {
+            "id": "trig_briefing",
+            "once": true,
+            "event": {
+              "type": "onStart"
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "message",
+                "text": "任务开始：采集 400 矿物并存活 90 tick"
+              },
+              {
+                "type": "setFlag",
+                "key": "briefing",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "trig_reinforcement",
+            "once": true,
+            "event": {
+              "type": "onStart"
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "spawnUnit",
+                "typeKey": "terran_marine",
+                "ownerID": 0,
+                "position": {
+                  "x": 6,
+                  "y": 6
+                }
+              },
+              {
+                "type": "setFlag",
+                "key": "reinforced",
+                "value": 1
+              },
+              {
+                "type": "message",
+                "text": "增援陆战队员已抵达"
+              }
+            ]
+          },
+          {
+            "id": "trig_halfway",
+            "once": true,
+            "event": {
+              "type": "onTick",
+              "intervalTicks": 10,
+              "offsetTicks": 0
+            },
+            "conditions": [
+              {
+                "type": "playerResources",
+                "playerID": 0,
+                "mineralsAtLeast": 350
+              }
+            ],
+            "actions": [
+              {
+                "type": "setFlag",
+                "key": "halfway",
+                "value": 1
+              },
+              {
+                "type": "message",
+                "text": "矿物采集过半"
+              }
+            ]
+          },
+          {
+            "id": "trig_periodic_status",
+            "once": false,
+            "event": {
+              "type": "onTick",
+              "intervalTicks": 30,
+              "offsetTicks": 30
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "message",
+                "text": "周期状态播报"
+              }
+            ]
+          }
+        ],
+        "victoryMessage": "第一课完成",
+        "defeatMessage": "第一课失败"
+      }
+    },
+    {
+      "id": "mission_02",
+      "name": "第二课：前哨与区域触发",
+      "mapFile": "maps/test_map_06_mission02.json",
+      "description": "部队进入中路触发增援，持续控制高地并摧毁敌方前哨。",
+      "humanPlayerID": 0,
+      "players": [
+        {
+          "id": 0,
+          "name": "Commander",
+          "race": "terran"
+        },
+        {
+          "id": 1,
+          "name": "Outpost",
+          "race": "terran"
+        }
+      ],
+      "initialResources": [
+        {
+          "playerID": 0,
+          "minerals": 400,
+          "gas": 100,
+          "supplyCap": 20
+        }
+      ],
+      "initialUnits": [
+        {
+          "typeKey": "terran_command_center",
+          "ownerID": 0,
+          "x": 1,
+          "y": 11
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 11
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 12
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 13
+        },
+        {
+          "typeKey": "terran_marine",
+          "ownerID": 0,
+          "x": 6,
+          "y": 11
+        },
+        {
+          "typeKey": "terran_marine",
+          "ownerID": 0,
+          "x": 6,
+          "y": 12
+        },
+        {
+          "typeKey": "terran_marine",
+          "ownerID": 0,
+          "x": 6,
+          "y": 13
+        },
+        {
+          "typeKey": "terran_command_center",
+          "ownerID": 1,
+          "x": 14,
+          "y": 2
+        },
+        {
+          "typeKey": "terran_marine",
+          "ownerID": 1,
+          "x": 13,
+          "y": 6
+        },
+        {
+          "typeKey": "terran_marine",
+          "ownerID": 1,
+          "x": 14,
+          "y": 6
+        }
+      ],
+      "fogEnabled": true,
+      "scenario": {
+        "id": "mission_02",
+        "name": "第二课：前哨与区域触发",
+        "humanPlayerID": 0,
+        "objectives": [
+          {
+            "id": "obj_destroy_outpost",
+            "title": "摧毁敌方前哨全部单位与建筑",
+            "kind": {
+              "type": "destroyAllOf",
+              "playerID": 1
+            },
+            "isRequired": true
+          },
+          {
+            "id": "obj_reach_mid",
+            "title": "部队抵达中路触发区",
+            "kind": {
+              "type": "controlRegion",
+              "playerID": 0,
+              "region": {
+                "minX": 8,
+                "minY": 9,
+                "maxX": 11,
+                "maxY": 12
+              },
+              "holdTicks": 3
+            },
+            "isRequired": false
+          }
+        ],
+        "triggers": [
+          {
+            "id": "trig_briefing_02",
+            "once": true,
+            "event": {
+              "type": "onStart"
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "message",
+                "text": "摧毁敌方前哨；进入中路可触发增援"
+              },
+              {
+                "type": "revealRegion",
+                "playerID": 0,
+                "region": {
+                  "minX": 12,
+                  "minY": 2,
+                  "maxX": 16,
+                  "maxY": 6
+                }
+              }
+            ]
+          },
+          {
+            "id": "trig_gate",
+            "once": true,
+            "event": {
+              "type": "unitEnteredRegion",
+              "playerID": 0,
+              "region": {
+                "minX": 8,
+                "minY": 9,
+                "maxX": 11,
+                "maxY": 12
+              },
+              "filter": {
+                "includeBuildings": false
+              }
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "setFlag",
+                "key": "assault",
+                "value": 1
+              },
+              {
+                "type": "message",
+                "text": "已抵达中路，增援出发"
+              },
+              {
+                "type": "spawnUnit",
+                "typeKey": "terran_marine",
+                "ownerID": 0,
+                "position": {
+                  "x": 7,
+                  "y": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "trig_assault_reinforce",
+            "once": false,
+            "event": {
+              "type": "onTick",
+              "intervalTicks": 20,
+              "offsetTicks": 20
+            },
+            "conditions": [
+              {
+                "type": "flagEquals",
+                "key": "assault",
+                "value": 1
+              },
+              {
+                "type": "objectiveCompleted",
+                "id": "obj_reach_mid"
+              }
+            ],
+            "actions": [
+              {
+                "type": "spawnUnit",
+                "typeKey": "terran_marine",
+                "ownerID": 0,
+                "position": {
+                  "x": 7,
+                  "y": 11
+                }
+              },
+              {
+                "type": "message",
+                "text": "持续增援抵达"
+              }
+            ]
+          },
+          {
+            "id": "trig_enemy_down",
+            "once": true,
+            "event": {
+              "type": "unitDestroyed",
+              "ownerID": 1,
+              "typeKey": "terran_command_center"
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "setFlag",
+                "key": "enemy_hq_destroyed",
+                "value": 1
+              },
+              {
+                "type": "message",
+                "text": "敌方主基地已被摧毁"
+              }
+            ]
+          }
+        ],
+        "victoryMessage": "第二课完成",
+        "defeatMessage": "第二课失败"
+      }
+    },
+    {
+      "id": "mission_03",
+      "name": "第三课：电脑对手",
+      "mapFile": "maps/test_map_06_mission01.json",
+      "description": "对抗 easy 难度 AI，坚持 240 tick。",
+      "humanPlayerID": 0,
+      "players": [
+        {
+          "id": 0,
+          "name": "Commander",
+          "race": "terran"
+        },
+        {
+          "id": 1,
+          "name": "Computer",
+          "race": "terran",
+          "difficulty": "easy"
+        }
+      ],
+      "initialResources": [
+        {
+          "playerID": 0,
+          "minerals": 400,
+          "gas": 100,
+          "supplyCap": 20
+        },
+        {
+          "playerID": 1,
+          "minerals": 250,
+          "gas": 50,
+          "supplyCap": 20
+        }
+      ],
+      "initialUnits": [
+        {
+          "typeKey": "terran_command_center",
+          "ownerID": 0,
+          "x": 1,
+          "y": 1
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 2
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 3
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 0,
+          "x": 5,
+          "y": 4
+        },
+        {
+          "typeKey": "terran_command_center",
+          "ownerID": 1,
+          "x": 15,
+          "y": 11
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 1,
+          "x": 14,
+          "y": 11
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 1,
+          "x": 14,
+          "y": 12
+        },
+        {
+          "typeKey": "terran_scv",
+          "ownerID": 1,
+          "x": 14,
+          "y": 13
+        }
+      ],
+      "fogEnabled": true,
+      "scenario": {
+        "id": "mission_03",
+        "name": "第三课：电脑对手",
+        "humanPlayerID": 0,
+        "objectives": [
+          {
+            "id": "obj_hold",
+            "title": "坚持 240 tick",
+            "kind": {
+              "type": "surviveTicks",
+              "ticks": 240
+            },
+            "isRequired": true
+          }
+        ],
+        "triggers": [
+          {
+            "id": "trig_briefing_03",
+            "once": true,
+            "event": {
+              "type": "onStart"
+            },
+            "conditions": [],
+            "actions": [
+              {
+                "type": "message",
+                "text": "抵御电脑对手，坚持 240 tick"
+              }
+            ]
+          }
+        ],
+        "victoryMessage": "第三课完成",
+        "defeatMessage": "第三课失败"
+      }
+    }
+  ]
+}

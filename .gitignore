@@ -1,0 +1,26 @@
+
+# Swift build artifacts
+.build/
+**/.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+
+# Xcode user data
+xcuserdata/
+*.xcuserdatad/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# IDE temporary files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
