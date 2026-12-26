@@ -1,0 +1,87 @@
+
+name: StarCraft iPad Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build StarCraftPad
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show environment
+        run: |
+          echo "=== macOS ==="
+          sw_vers
+          echo "=== Xcode ==="
+          xcodebuild -version
+          echo "=== Swift ==="
+          swift --version
+
+      - name: Check project structure
+        run: |
+          echo "=== Repository root ==="
+          pwd
+          ls -la
+          echo "=== Required directories ==="
+          for dir in \
+            SharedCore \
+            SharedPresentation \
+            Data \
+            Platforms/iPadApp/StarCraftPad.xcodeproj
+          do
+            if [ -e "$dir" ]; then
+              echo "FOUND: $dir"
+            else
+              echo "MISSING: $dir"
+            fi
+          done
+
+      - name: Resolve Xcode project
+        run: |
+          set -o pipefail
+          xcodebuild -list \
+            -project Platforms/iPadApp/StarCraftPad.xcodeproj \
+            2>&1 | tee project-list.log
+
+      - name: Build iPad Simulator
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Platforms/iPadApp/StarCraftPad.xcodeproj \
+            -scheme StarCraftPad \
+            -sdk iphonesimulator \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/StarCraftDerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            build 2>&1 | tee build.log
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarCraft-iPad-Build-Logs
+          path: |
+            project-list.log
+            build.log
+          if-no-files-found: warn
+
+      - name: Upload simulator app
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarCraft-iPad-Simulator-App
+          path: ${{ runner.temp }}/StarCraftDerivedData/Build/Products/Debug-iphonesimulator/StarCraftPad.app
+          if-no-files-found: error
