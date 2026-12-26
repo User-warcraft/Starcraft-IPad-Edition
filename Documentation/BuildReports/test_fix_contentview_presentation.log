@@ -1,0 +1,108 @@
+﻿swift.exe : Building for debugging...
+所在位置 行:676 字符: 1
++ & $script:SwiftExe test 2>&1 | Out-String | Set-Content -Encoding utf ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Building for debugging...:String) 
+    [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Computing dependencies]
+[Using on-disk description]
+Build complete! (2.61 secs)
+Test Suite 'All tests' started at 2026-12-26 07:28:30.274
+
+Test Suite 'Debug-windows-x86_64.xctest' started at 2026-12-26 07:28:30.277
+
+Test Suite 'Phase7ComprehensiveTests' started at 2026-12-26 07:28:30.277
+
+Test Case 'Phase7ComprehensiveTests.testCommandRouterMoveBuildTrainAndStop' started at 2026-12-26 07:28:30.277
+
+Test Case 'Phase7ComprehensiveTests.testCommandRouterMoveBuildTrainAndStop' passed (0.04 seconds)
+
+Test Case 'Phase7ComprehensiveTests.testCommandRouterRejectsInvalidRequests' started at 2026-12-26 07:28:30.318
+
+Test Case 'Phase7ComprehensiveTests.testCommandRouterRejectsInvalidRequests' passed (0.028 seconds)
+
+Test Case 'Phase7ComprehensiveTests.testIdenticalSessionsProduceIdenticalSnapshotAndHUD' started at 2026-12-26 07:28:30.346
+
+Test Case 'Phase7ComprehensiveTests.testIdenticalSessionsProduceIdenticalSnapshotAndHUD' passed (0.323 seconds)
+
+Test Case 'Phase7ComprehensiveTests.testSelectionResolverHitTestAndDoubleTap' started at 2026-12-26 07:28:30.669
+
+Test Case 'Phase7ComprehensiveTests.testSelectionResolverHitTestAndDoubleTap' passed (0.049 seconds)
+
+Test Case 'Phase7ComprehensiveTests.testSessionSaveRestoreAndSettings' started at 2026-12-26 07:28:30.718
+
+Test Case 'Phase7ComprehensiveTests.testSessionSaveRestoreAndSettings' passed (0.937 seconds)
+
+Test Case 'Phase7ComprehensiveTests.testSessionTouchToSelectionAndCommandPipeline' started at 2026-12-26 07:28:31.656
+
+Test Case 'Phase7ComprehensiveTests.testSessionTouchToSelectionAndCommandPipeline' passed (0.03 seconds)
+
+Test Case 'Phase7ComprehensiveTests.testSnapshotFogThreeStatesAndMinimap' started at 2026-12-26 07:28:31.686
+
+Test Case 'Phase7ComprehensiveTests.testSnapshotFogThreeStatesAndMinimap' passed (0.051 seconds)
+
+Test Suite 'Phase7ComprehensiveTests' passed at 2026-12-26 07:28:31.737
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 1.46 (1.46) seconds
+
+Test Suite 'Phase7MechanismTests' started at 2026-12-26 07:28:31.737
+
+Test Case 'Phase7MechanismTests.testAudioCueBusAndAnimationTimeline' started at 2026-12-26 07:28:31.737
+
+Test Case 'Phase7MechanismTests.testAudioCueBusAndAnimationTimeline' passed (0.0 seconds)
+
+Test Case 'Phase7MechanismTests.testCameraCoordinateRoundTripAndClamp' started at 2026-12-26 07:28:31.738
+
+Test Case 'Phase7MechanismTests.testCameraCoordinateRoundTripAndClamp' passed (0.0 seconds)
+
+Test Case 'Phase7MechanismTests.testCameraZoomAroundAnchorPreservesGrid' started at 2026-12-26 07:28:31.738
+
+Test Case 'Phase7MechanismTests.testCameraZoomAroundAnchorPreservesGrid' passed (0.0 seconds)
+
+Test Case 'Phase7MechanismTests.testHUDModelsConformToIdentifiable' started at 2026-12-26 07:28:31.738
+
+Test Case 'Phase7MechanismTests.testHUDModelsConformToIdentifiable' passed (0.104 seconds)
+
+Test Case 'Phase7MechanismTests.testHUDViewModelCommandsAndAlerts' started at 2026-12-26 07:28:31.843
+
+Test Case 'Phase7MechanismTests.testHUDViewModelCommandsAndAlerts' passed (0.064 seconds)
+
+Test Case 'Phase7MechanismTests.testSelectionAddTogglePruneAndControlGroups' started at 2026-12-26 07:28:31.907
+
+Test Case 'Phase7MechanismTests.testSelectionAddTogglePruneAndControlGroups' passed (0.013 seconds)
+
+Test Case 'Phase7MechanismTests.testSettingsValidationAndPersistence' started at 2026-12-26 07:28:31.919
+
+Test Case 'Phase7MechanismTests.testSettingsValidationAndPersistence' passed (0.028 seconds)
+
+Test Case 'Phase7MechanismTests.testTouchGestureRouterDeterministic' started at 2026-12-26 07:28:31.947
+
+Test Case 'Phase7MechanismTests.testTouchGestureRouterDeterministic' passed (0.113 seconds)
+
+Test Case 'Phase7MechanismTests.testTouchGestureRouterSingleAndMultiTouch' started at 2026-12-26 07:28:32.061
+
+Test Case 'Phase7MechanismTests.testTouchGestureRouterSingleAndMultiTouch' passed (0.001 seconds)
+
+Test Suite 'Phase7MechanismTests' passed at 2026-12-26 07:28:32.062
+
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.324 (0.324) seconds
+
+Test Suite 'Debug-windows-x86_64.xctest' passed at 2026-12-26 07:28:32.062
+
+	 Executed 16 tests, with 0 failures (0 unexpected) in 1.784 (1.784) seconds
+
+Test Suite 'All tests' passed at 2026-12-26 07:28:32.062
+
+	 Executed 16 tests, with 0 failures (0 unexpected) in 1.784 (1.784) seconds
+
+鈼?Test run started.
+
+鈫?Testing Library Version: 6.4.3 (ba0861fb203553c)
+
+鈫?Target Platform: x86_64-unknown-windows-msvc
+
+鈭?Test run with 0 tests in 0 suites passed after 0.001 seconds.
+
+

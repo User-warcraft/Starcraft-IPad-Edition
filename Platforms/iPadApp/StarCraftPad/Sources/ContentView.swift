@@ -371,7 +371,7 @@ private struct HUDOverlay: View {
                     }
                 }
                 .padding(.horizontal, 8).padding(.top, 8)
-                if host.session.targeting != nil {
+                if host.session.targeting != .none {
                     Text(targetingText)
                         .font(.caption)
                         .padding(.horizontal, 12).padding(.vertical, 4)
@@ -781,7 +781,9 @@ private struct MinimapView: View {
         .frame(width: 176, height: 116)
         .background(Color.black)
         .border(SCTheme.panelEdge, width: 1)
-        .gesture(TapGesture().onEnded { value in
+        // SpatialTapGesture.Value 提供局部坐标 location；TapGesture.Value 为 Void，无法取点击点。
+        // 坐标仍按小地图 176×116 的局部帧换算为 GridPosition，保持原有居中语义。
+        .gesture(SpatialTapGesture().onEnded { value in
             let w = Double(max(1, m.width))
             let h = Double(max(1, m.height))
             let grid = GridPosition(x: Int(value.location.x / 176.0 * w),
@@ -794,7 +796,8 @@ private struct MinimapView: View {
     }
 }
 
-private extension Array {
+/// 仅用于按首次出现顺序去重显示名称；约束 Element: Hashable，避免放宽核心类型约束。
+private extension Array where Element: Hashable {
     func removeDuplicates() -> [Element] {
         var seen = Set<Element>()
         return filter { seen.insert($0).inserted }
