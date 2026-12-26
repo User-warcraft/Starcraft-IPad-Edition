@@ -1,0 +1,899 @@
+=== swift test (SharedCore) ===
+swift.exe : Building for debugging...
+所在位置 C:\WorkBuddy\Starcraft IPad Edition\Tools\test.ps1:10 字符: 10
++ $first = & $script:SwiftExe test 2>&1 | Out-String
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Building for debugging...:String) 
+    [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Computing dependencies]
+[Using on-disk description]
+C:\WorkBuddy\Starcraft IPad Edition\SharedCore\Package.swift: SharedCoreTests-p
+roduct: lld-link: error: failed to write output 'C:\WorkBuddy\Starcraft IPad Ed
+ition\SharedCore\.build\out\Products\Debug-windows-x86_64\SharedCoreTests.dll':
+ permission denied
+
+C:\WorkBuddy\Starcraft IPad Edition\SharedCore\Package.swift: SharedCoreTests-p
+roduct: clang: error: unable to remove file: permission denied
+
+C:\WorkBuddy\Starcraft IPad Edition\SharedCore\Package.swift: SharedCoreTests-p
+roduct: clang: error: linker command failed with exit code 1 (use -v to see inv
+ocation)
+
+
+error: Ld C:\\WorkBuddy\\Starcraft\ IPad\ Edition\\SharedCore\\.build\\out\\Pro
+ducts\\Debug-windows-x86_64\\SharedCoreTests.dll normal failed with a nonzero e
+xit code. Command line:     cd "C:\WorkBuddy\Starcraft IPad Edition\SharedCore"
+    C:\Users\System32\AppData\Local\Programs\Swift\Toolchains\6.4.3+Asserts\usr
+\bin\swiftc.exe -target x86_64-unknown-windows-msvc -emit-library -sdk C:\Users
+\System32\AppData\Local\Programs\Swift\Platforms\6.4.3\Windows.platform\Develop
+er\SDKs\Windows.sdk "-LC:\WorkBuddy\Starcraft IPad Edition\SharedCore\.build\ou
+t\Intermediates.noindex\EagerLinkingTBDs\Debug-windows-x86_64" "-LC:\WorkBuddy\
+Starcraft IPad Edition\SharedCore\.build\out\Products\Debug-windows-x86_64" -LC
+:\Users\System32\AppData\Local\Programs\Swift\Platforms\6.4.3\Windows.platform\
+Developer\SDKs\Windows.sdk\usr\lib\swift\windows\x86_64 -LC:\Users\System32\App
+Data\Local\Programs\Swift\Platforms\6.4.3\Windows.platform\Developer\Library\Te
+sting-6.4.3\usr\lib\swift\windows -LC:\Users\System32\AppData\Local\Programs\Sw
+ift\Platforms\6.4.3\Windows.platform\Developer\Library\Testing-6.4.3\usr\lib\sw
+ift\windows\x86_64 -LC:\Users\System32\AppData\Local\Programs\Swift\Platforms\6
+.4.3\Windows.platform\Developer\Library\XCTest-6.4.3\usr\lib\swift\windows\x86_
+64 -LC:\Users\System32\AppData\Local\Programs\Swift\Platforms\6.4.3\Windows.pla
+tform\Developer\Library\XCTest-6.4.3\usr\lib\swift\windows "@C:\WorkBuddy\Starc
+raft IPad Edition\SharedCore\.build\out\Intermediates.noindex\SharedCore.build\
+Debug-windows-x86_64\SharedCoreTests-p.build\Objects-normal\x86_64\SharedCoreTe
+sts.LinkFileList" -Xlinker /OPT:REF -LC:\Users\System32\AppData\Local\Programs\
+Swift\Toolchains\6.4.3+Asserts\usr\lib\swift -L/usr/lib/swift -use-ld=lld-link 
+-Xlinker -debug:dwarf "@C:\WorkBuddy\Starcraft IPad Edition\SharedCore\.build\o
+ut\Products\Debug-windows-x86_64\SharedCore.objlib\args.resp" -o "C:\WorkBuddy\
+Starcraft IPad Edition\SharedCore\.build\out\Products\Debug-windows-x86_64\Shar
+edCoreTests.dll"
+error: Build failed
+error: fatalError
+
+=== retry with isolated scratch path: C:\WorkBuddy\Starcraft IPad Edition\SharedCore\.build_verify ===
+swift.exe : Building for debugging...
+所在位置 C:\WorkBuddy\Starcraft IPad Edition\Tools\test.ps1:19 字符: 15
++ ...   $second = & $script:SwiftExe test --scratch-path "$scratch" -j 1 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Building for debugging...:String) 
+    [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Computing dependencies]
+[Using on-disk description]
+Build complete! (1.92 secs)
+Test Suite 'All tests' started at 2026-12-26 07:07:04.749
+
+Test Suite 'Debug-windows-x86_64.xctest' started at 2026-12-26 07:07:04.844
+
+Test Suite 'AllRacesContentTests' started at 2026-12-26 07:07:04.844
+
+Test Case 'AllRacesContentTests.testDuplicateKeyRejected' started at 2026-12-26 07:07:04.844
+
+Test Case 'AllRacesContentTests.testDuplicateKeyRejected' passed (0.055 seconds)
+
+Test Case 'AllRacesContentTests.testEveryAbilityHasCasterAndTech' started at 2026-12-26 07:07:04.901
+
+Test Case 'AllRacesContentTests.testEveryAbilityHasCasterAndTech' passed (0.112 seconds)
+
+Test Case 'AllRacesContentTests.testLoadAllThreeRacesAndCounts' started at 2026-12-26 07:07:05.013
+
+Test Case 'AllRacesContentTests.testLoadAllThreeRacesAndCounts' passed (0.008 seconds)
+
+Test Case 'AllRacesContentTests.testVerifiedBroodWarNumbers' started at 2026-12-26 07:07:05.021
+
+Test Case 'AllRacesContentTests.testVerifiedBroodWarNumbers' passed (0.01 seconds)
+
+Test Suite 'AllRacesContentTests' passed at 2026-12-26 07:07:05.032
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.186 (0.186) seconds
+
+Test Suite 'AllRacesDeterminismTests' started at 2026-12-26 07:07:05.032
+
+Test Case 'AllRacesDeterminismTests.testThreeRaceScenarioDeterministic' started at 2026-12-26 07:07:05.032
+
+Test Case 'AllRacesDeterminismTests.testThreeRaceScenarioDeterministic' passed (0.985 seconds)
+
+Test Case 'AllRacesDeterminismTests.testThreeRaceStateCodableRoundTrip' started at 2026-12-26 07:07:06.017
+
+Test Case 'AllRacesDeterminismTests.testThreeRaceStateCodableRoundTrip' passed (0.488 seconds)
+
+Test Suite 'AllRacesDeterminismTests' passed at 2026-12-26 07:07:06.505
+
+	 Executed 2 tests, with 0 failures (0 unexpected) in 1.473 (1.473) seconds
+
+Test Suite 'AllRacesSystemsTests' started at 2026-12-26 07:07:06.505
+
+Test Case 'AllRacesSystemsTests.testProtossAbilitiesRealEffects' started at 2026-12-26 07:07:06.505
+
+Test Case 'AllRacesSystemsTests.testProtossAbilitiesRealEffects' passed (0.023 seconds)
+
+Test Case 'AllRacesSystemsTests.testProtossMiningCycleMineralsAndGas' started at 2026-12-26 07:07:06.528
+
+Test Case 'AllRacesSystemsTests.testProtossMiningCycleMineralsAndGas' passed (0.175 seconds)
+
+Test Case 'AllRacesSystemsTests.testProtossProductionAndUpgradeEffects' started at 2026-12-26 07:07:06.702
+
+Test Case 'AllRacesSystemsTests.testProtossProductionAndUpgradeEffects' passed (1.045 seconds)
+
+Test Case 'AllRacesSystemsTests.testZergAbilitiesRealEffects' started at 2026-12-26 07:07:07.748
+
+Test Case 'AllRacesSystemsTests.testZergAbilitiesRealEffects' passed (0.068 seconds)
+
+Test Case 'AllRacesSystemsTests.testZergMiningCycleMineralsAndGas' started at 2026-12-26 07:07:07.816
+
+Test Case 'AllRacesSystemsTests.testZergMiningCycleMineralsAndGas' passed (0.122 seconds)
+
+Test Case 'AllRacesSystemsTests.testZergProductionAndUpgradeEffects' started at 2026-12-26 07:07:07.938
+
+Test Case 'AllRacesSystemsTests.testZergProductionAndUpgradeEffects' passed (0.676 seconds)
+
+Test Suite 'AllRacesSystemsTests' passed at 2026-12-26 07:07:08.614
+
+	 Executed 6 tests, with 0 failures (0 unexpected) in 2.11 (2.11) seconds
+
+Test Suite 'DataLoaderTests' started at 2026-12-26 07:07:08.614
+
+Test Case 'DataLoaderTests.testFileNotFound' started at 2026-12-26 07:07:08.614
+
+Test Case 'DataLoaderTests.testFileNotFound' passed (0.004 seconds)
+
+Test Case 'DataLoaderTests.testLoadConfigurationDecodeError' started at 2026-12-26 07:07:08.619
+
+Test Case 'DataLoaderTests.testLoadConfigurationDecodeError' passed (0.02 seconds)
+
+Test Case 'DataLoaderTests.testLoadConfigurationSuccess' started at 2026-12-26 07:07:08.639
+
+Test Case 'DataLoaderTests.testLoadConfigurationSuccess' passed (0.015 seconds)
+
+Test Case 'DataLoaderTests.testLoadConfigurationValidationError' started at 2026-12-26 07:07:08.654
+
+Test Case 'DataLoaderTests.testLoadConfigurationValidationError' passed (0.12 seconds)
+
+Test Case 'DataLoaderTests.testLoadPlayersDuplicateIDError' started at 2026-12-26 07:07:08.774
+
+Test Case 'DataLoaderTests.testLoadPlayersDuplicateIDError' passed (0.017 seconds)
+
+Test Case 'DataLoaderTests.testLoadPlayersEmptyError' started at 2026-12-26 07:07:08.792
+
+Test Case 'DataLoaderTests.testLoadPlayersEmptyError' passed (0.013 seconds)
+
+Test Case 'DataLoaderTests.testLoadPlayersSuccess' started at 2026-12-26 07:07:08.805
+
+Test Case 'DataLoaderTests.testLoadPlayersSuccess' passed (0.016 seconds)
+
+Test Suite 'DataLoaderTests' passed at 2026-12-26 07:07:08.821
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.206 (0.206) seconds
+
+Test Suite 'DeterminismTests' started at 2026-12-26 07:07:08.821
+
+Test Case 'DeterminismTests.testDifferentSeedDifferentResult' started at 2026-12-26 07:07:08.821
+
+Test Case 'DeterminismTests.testDifferentSeedDifferentResult' passed (0.002 seconds)
+
+Test Case 'DeterminismTests.testResetRestoresDeterministicBaseline' started at 2026-12-26 07:07:08.823
+
+Test Case 'DeterminismTests.testResetRestoresDeterministicBaseline' passed (0.001 seconds)
+
+Test Case 'DeterminismTests.testSameInputSameResult' started at 2026-12-26 07:07:08.824
+
+Test Case 'DeterminismTests.testSameInputSameResult' passed (0.002 seconds)
+
+Test Suite 'DeterminismTests' passed at 2026-12-26 07:07:08.826
+
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+
+Test Suite 'EconomyTests' started at 2026-12-26 07:07:08.826
+
+Test Case 'EconomyTests.testAddResources' started at 2026-12-26 07:07:08.826
+
+Test Case 'EconomyTests.testAddResources' passed (0.0 seconds)
+
+Test Case 'EconomyTests.testDeterministicOrderOfMutations' started at 2026-12-26 07:07:08.826
+
+Test Case 'EconomyTests.testDeterministicOrderOfMutations' passed (0.0 seconds)
+
+Test Case 'EconomyTests.testSpendSuccessAndAtomicFailure' started at 2026-12-26 07:07:08.826
+
+Test Case 'EconomyTests.testSpendSuccessAndAtomicFailure' passed (0.0 seconds)
+
+Test Case 'EconomyTests.testSupplyCapAndConsume' started at 2026-12-26 07:07:08.826
+
+Test Case 'EconomyTests.testSupplyCapAndConsume' passed (0.0 seconds)
+
+Test Suite 'EconomyTests' passed at 2026-12-26 07:07:08.826
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'MapLoaderTests' started at 2026-12-26 07:07:08.827
+
+Test Case 'MapLoaderTests.testCellCountMismatchError' started at 2026-12-26 07:07:08.827
+
+Test Case 'MapLoaderTests.testCellCountMismatchError' passed (0.004 seconds)
+
+Test Case 'MapLoaderTests.testDecodeError' started at 2026-12-26 07:07:08.831
+
+Test Case 'MapLoaderTests.testDecodeError' passed (0.0 seconds)
+
+Test Case 'MapLoaderTests.testInvalidSizeError' started at 2026-12-26 07:07:08.831
+
+Test Case 'MapLoaderTests.testInvalidSizeError' passed (0.0 seconds)
+
+Test Case 'MapLoaderTests.testLoadFromMemoryWithOverrides' started at 2026-12-26 07:07:08.831
+
+Test Case 'MapLoaderTests.testLoadFromMemoryWithOverrides' passed (0.001 seconds)
+
+Test Case 'MapLoaderTests.testLoadTestMapFromDisk' started at 2026-12-26 07:07:08.832
+
+Test Case 'MapLoaderTests.testLoadTestMapFromDisk' passed (0.001 seconds)
+
+Test Case 'MapLoaderTests.testLoadWithFullCells' started at 2026-12-26 07:07:08.833
+
+Test Case 'MapLoaderTests.testLoadWithFullCells' passed (0.0 seconds)
+
+Test Case 'MapLoaderTests.testOverrideOutOfBoundsError' started at 2026-12-26 07:07:08.833
+
+Test Case 'MapLoaderTests.testOverrideOutOfBoundsError' passed (0.0 seconds)
+
+Test Case 'MapLoaderTests.testUnknownDefaultTerrainError' started at 2026-12-26 07:07:08.833
+
+Test Case 'MapLoaderTests.testUnknownDefaultTerrainError' passed (0.0 seconds)
+
+Test Suite 'MapLoaderTests' passed at 2026-12-26 07:07:08.833
+
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+
+Test Suite 'MapTests' started at 2026-12-26 07:07:08.833
+
+Test Case 'MapTests.testCellCountMismatchError' started at 2026-12-26 07:07:08.833
+
+Test Case 'MapTests.testCellCountMismatchError' passed (0.0 seconds)
+
+Test Case 'MapTests.testCoordinateConversion' started at 2026-12-26 07:07:08.834
+
+Test Case 'MapTests.testCoordinateConversion' passed (0.0 seconds)
+
+Test Case 'MapTests.testMapInitAndBounds' started at 2026-12-26 07:07:08.834
+
+Test Case 'MapTests.testMapInitAndBounds' passed (0.0 seconds)
+
+Test Case 'MapTests.testMapResetRestoresTerrain' started at 2026-12-26 07:07:08.834
+
+Test Case 'MapTests.testMapResetRestoresTerrain' passed (0.0 seconds)
+
+Test Case 'MapTests.testTerrainPassabilityQuery' started at 2026-12-26 07:07:08.834
+
+Test Case 'MapTests.testTerrainPassabilityQuery' passed (0.0 seconds)
+
+Test Suite 'MapTests' passed at 2026-12-26 07:07:08.834
+
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'MovementTests' started at 2026-12-26 07:07:08.834
+
+Test Case 'MovementTests.testFasterSpeedCrossesMultipleCells' started at 2026-12-26 07:07:08.834
+
+Test Case 'MovementTests.testFasterSpeedCrossesMultipleCells' passed (0.001 seconds)
+
+Test Case 'MovementTests.testFrameRateIndependence' started at 2026-12-26 07:07:08.835
+
+Test Case 'MovementTests.testFrameRateIndependence' passed (0.0 seconds)
+
+Test Case 'MovementTests.testInvalidSpeedAndMissingEntity' started at 2026-12-26 07:07:08.836
+
+Test Case 'MovementTests.testInvalidSpeedAndMissingEntity' passed (0.0 seconds)
+
+Test Case 'MovementTests.testIssueMoveCreatesPath' started at 2026-12-26 07:07:08.836
+
+Test Case 'MovementTests.testIssueMoveCreatesPath' passed (0.0 seconds)
+
+Test Case 'MovementTests.testMoveAdvancesByTick' started at 2026-12-26 07:07:08.836
+
+Test Case 'MovementTests.testMoveAdvancesByTick' passed (0.0 seconds)
+
+Test Case 'MovementTests.testMoveArrivesAndStops' started at 2026-12-26 07:07:08.837
+
+Test Case 'MovementTests.testMoveArrivesAndStops' passed (0.0 seconds)
+
+Test Case 'MovementTests.testOccupancyBlocksMovement' started at 2026-12-26 07:07:08.837
+
+Test Case 'MovementTests.testOccupancyBlocksMovement' passed (0.0 seconds)
+
+Test Case 'MovementTests.testWallBlocksMovement' started at 2026-12-26 07:07:08.837
+
+Test Case 'MovementTests.testWallBlocksMovement' passed (0.0 seconds)
+
+Test Suite 'MovementTests' passed at 2026-12-26 07:07:08.837
+
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+
+Test Suite 'PathfindingTests' started at 2026-12-26 07:07:08.837
+
+Test Case 'PathfindingTests.testCustomPassableClosure' started at 2026-12-26 07:07:08.837
+
+Test Case 'PathfindingTests.testCustomPassableClosure' passed (0.0 seconds)
+
+Test Case 'PathfindingTests.testDeterministicPath' started at 2026-12-26 07:07:08.838
+
+Test Case 'PathfindingTests.testDeterministicPath' passed (0.0 seconds)
+
+Test Case 'PathfindingTests.testInvalidStartAndGoal' started at 2026-12-26 07:07:08.838
+
+Test Case 'PathfindingTests.testInvalidStartAndGoal' passed (0.0 seconds)
+
+Test Case 'PathfindingTests.testNoPathWhenWalledOff' started at 2026-12-26 07:07:08.838
+
+Test Case 'PathfindingTests.testNoPathWhenWalledOff' passed (0.0 seconds)
+
+Test Case 'PathfindingTests.testObstacleDetour' started at 2026-12-26 07:07:08.838
+
+Test Case 'PathfindingTests.testObstacleDetour' passed (0.0 seconds)
+
+Test Case 'PathfindingTests.testSameCellPath' started at 2026-12-26 07:07:08.838
+
+Test Case 'PathfindingTests.testSameCellPath' passed (0.0 seconds)
+
+Test Case 'PathfindingTests.testStraightPath' started at 2026-12-26 07:07:08.839
+
+Test Case 'PathfindingTests.testStraightPath' passed (0.0 seconds)
+
+Test Suite 'PathfindingTests' passed at 2026-12-26 07:07:08.839
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'PerformanceTests' started at 2026-12-26 07:07:08.839
+
+Test Case 'PerformanceTests.testMapCreationAndResetPerformance' started at 2026-12-26 07:07:08.839
+
+[PERF] map 128x128: 100x(setTerrain+reset) = 0.0001s
+
+Test Case 'PerformanceTests.testMapCreationAndResetPerformance' passed (0.001 seconds)
+
+Test Case 'PerformanceTests.testOccupancyQueryWithManyPlacements' started at 2026-12-26 07:07:08.840
+
+[PERF] occupancy: 500 queries over 200 placements = 0.1362s (collisions=34)
+
+Test Case 'PerformanceTests.testOccupancyQueryWithManyPlacements' passed (0.137 seconds)
+
+Test Case 'PerformanceTests.testPathfindingOnLargeMap' started at 2026-12-26 07:07:08.976
+
+[PERF] pathfinding 60x60 corner-to-corner = 0.0035s
+
+Test Case 'PerformanceTests.testPathfindingOnLargeMap' passed (0.004 seconds)
+
+Test Case 'PerformanceTests.testSimulationTickWithManyMovingUnits' started at 2026-12-26 07:07:08.980
+
+[PERF] simulation: 100 units x 200 ticks = 0.0787s
+
+Test Case 'PerformanceTests.testSimulationTickWithManyMovingUnits' passed (0.09 seconds)
+
+Test Suite 'PerformanceTests' passed at 2026-12-26 07:07:09.070
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.231 (0.231) seconds
+
+Test Suite 'Phase2DeterminismTests' started at 2026-12-26 07:07:09.070
+
+Test Case 'Phase2DeterminismTests.testCodableRoundTrip' started at 2026-12-26 07:07:09.070
+
+Test Case 'Phase2DeterminismTests.testCodableRoundTrip' passed (0.003 seconds)
+
+Test Case 'Phase2DeterminismTests.testDifferentFrameRateSameResult' started at 2026-12-26 07:07:09.073
+
+Test Case 'Phase2DeterminismTests.testDifferentFrameRateSameResult' passed (0.005 seconds)
+
+Test Case 'Phase2DeterminismTests.testMapResetRestoresState' started at 2026-12-26 07:07:09.078
+
+Test Case 'Phase2DeterminismTests.testMapResetRestoresState' passed (0.004 seconds)
+
+Test Case 'Phase2DeterminismTests.testPathfindingRepeatable' started at 2026-12-26 07:07:09.082
+
+Test Case 'Phase2DeterminismTests.testPathfindingRepeatable' passed (0.001 seconds)
+
+Test Case 'Phase2DeterminismTests.testResourceMutationOrderDeterministic' started at 2026-12-26 07:07:09.083
+
+Test Case 'Phase2DeterminismTests.testResourceMutationOrderDeterministic' passed (0.004 seconds)
+
+Test Case 'Phase2DeterminismTests.testSameMapAndInputSameFingerprint' started at 2026-12-26 07:07:09.088
+
+Test Case 'Phase2DeterminismTests.testSameMapAndInputSameFingerprint' passed (0.005 seconds)
+
+Test Case 'Phase2DeterminismTests.testSameTickCountSamePosition' started at 2026-12-26 07:07:09.092
+
+Test Case 'Phase2DeterminismTests.testSameTickCountSamePosition' passed (0.001 seconds)
+
+Test Suite 'Phase2DeterminismTests' passed at 2026-12-26 07:07:09.093
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.023 (0.023) seconds
+
+Test Suite 'Phase3ContentTests' started at 2026-12-26 07:07:09.093
+
+Test Case 'Phase3ContentTests.testContentLoaderRejectsDuplicateKey' started at 2026-12-26 07:07:09.093
+
+Test Case 'Phase3ContentTests.testContentLoaderRejectsDuplicateKey' passed (0.0 seconds)
+
+Test Case 'Phase3ContentTests.testContentLoaderRejectsMissingReference' started at 2026-12-26 07:07:09.093
+
+Test Case 'Phase3ContentTests.testContentLoaderRejectsMissingReference' passed (0.0 seconds)
+
+Test Case 'Phase3ContentTests.testDamageOrderArmorBeforeMultiplierAndMinimumHalf' started at 2026-12-26 07:07:09.094
+
+Test Case 'Phase3ContentTests.testDamageOrderArmorBeforeMultiplierAndMinimumHalf' passed (0.0 seconds)
+
+Test Case 'Phase3ContentTests.testDamageTypeMatrix' started at 2026-12-26 07:07:09.094
+
+Test Case 'Phase3ContentTests.testDamageTypeMatrix' passed (0.0 seconds)
+
+Test Case 'Phase3ContentTests.testLoadTerranCatalog' started at 2026-12-26 07:07:09.094
+
+Test Case 'Phase3ContentTests.testLoadTerranCatalog' passed (0.003 seconds)
+
+Test Case 'Phase3ContentTests.testShieldsAlwaysTakeFullDamageAndMatrixFirst' started at 2026-12-26 07:07:09.097
+
+Test Case 'Phase3ContentTests.testShieldsAlwaysTakeFullDamageAndMatrixFirst' passed (0.0 seconds)
+
+Test Suite 'Phase3ContentTests' passed at 2026-12-26 07:07:09.097
+
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+
+Test Suite 'Phase3DeterminismTests' started at 2026-12-26 07:07:09.097
+
+Test Case 'Phase3DeterminismTests.testDifferentFrameRatesSameTickResult' started at 2026-12-26 07:07:09.097
+
+Test Case 'Phase3DeterminismTests.testDifferentFrameRatesSameTickResult' passed (0.022 seconds)
+
+Test Case 'Phase3DeterminismTests.testPhase3StateCodableRoundTrip' started at 2026-12-26 07:07:09.119
+
+Test Case 'Phase3DeterminismTests.testPhase3StateCodableRoundTrip' passed (0.052 seconds)
+
+Test Case 'Phase3DeterminismTests.testSameScenarioSameFingerprint' started at 2026-12-26 07:07:09.171
+
+Test Case 'Phase3DeterminismTests.testSameScenarioSameFingerprint' passed (0.086 seconds)
+
+Test Suite 'Phase3DeterminismTests' passed at 2026-12-26 07:07:09.257
+
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.16 (0.16) seconds
+
+Test Suite 'Phase3SystemsTests' started at 2026-12-26 07:07:09.257
+
+Test Case 'Phase3SystemsTests.testBuildAndTrainAndSupplyCap' started at 2026-12-26 07:07:09.257
+
+Test Case 'Phase3SystemsTests.testBuildAndTrainAndSupplyCap' passed (0.162 seconds)
+
+Test Case 'Phase3SystemsTests.testCombatAndDeathReleasesSupply' started at 2026-12-26 07:07:09.419
+
+Test Case 'Phase3SystemsTests.testCombatAndDeathReleasesSupply' passed (0.004 seconds)
+
+Test Case 'Phase3SystemsTests.testEmpLockdownMatrixYamatoAndSiegeMode' started at 2026-12-26 07:07:09.423
+
+Test Case 'Phase3SystemsTests.testEmpLockdownMatrixYamatoAndSiegeMode' passed (0.004 seconds)
+
+Test Case 'Phase3SystemsTests.testMiningCycleDeliversMinerals' started at 2026-12-26 07:07:09.427
+
+Test Case 'Phase3SystemsTests.testMiningCycleDeliversMinerals' passed (0.041 seconds)
+
+Test Case 'Phase3SystemsTests.testPrerequisiteGatesProduction' started at 2026-12-26 07:07:09.468
+
+Test Case 'Phase3SystemsTests.testPrerequisiteGatesProduction' passed (0.003 seconds)
+
+Test Case 'Phase3SystemsTests.testResearchAndStimPackHalvesCooldown' started at 2026-12-26 07:07:09.471
+
+Test Case 'Phase3SystemsTests.testResearchAndStimPackHalvesCooldown' passed (0.068 seconds)
+
+Test Case 'Phase3SystemsTests.testWeaponUpgradeIncreasesDamage' started at 2026-12-26 07:07:09.540
+
+Test Case 'Phase3SystemsTests.testWeaponUpgradeIncreasesDamage' passed (0.003 seconds)
+
+Test Suite 'Phase3SystemsTests' passed at 2026-12-26 07:07:09.543
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.286 (0.286) seconds
+
+Test Suite 'Phase4ComprehensiveTests' started at 2026-12-26 07:07:09.543
+
+Test Case 'Phase4ComprehensiveTests.testComprehensiveBattleCodableRoundTrip' started at 2026-12-26 07:07:09.543
+
+Test Case 'Phase4ComprehensiveTests.testComprehensiveBattleCodableRoundTrip' passed (0.452 seconds)
+
+Test Case 'Phase4ComprehensiveTests.testComprehensiveBattleDeterministic' started at 2026-12-26 07:07:09.995
+
+Test Case 'Phase4ComprehensiveTests.testComprehensiveBattleDeterministic' passed (0.907 seconds)
+
+Test Suite 'Phase4ComprehensiveTests' passed at 2026-12-26 07:07:10.902
+
+	 Executed 2 tests, with 0 failures (0 unexpected) in 1.36 (1.36) seconds
+
+Test Suite 'Phase4MechanismTests' started at 2026-12-26 07:07:10.903
+
+Test Case 'Phase4MechanismTests.testAStarDiagonalPathAndNoCornerCutting' started at 2026-12-26 07:07:10.903
+
+Test Case 'Phase4MechanismTests.testAStarDiagonalPathAndNoCornerCutting' passed (0.003 seconds)
+
+Test Case 'Phase4MechanismTests.testAirUnitIgnoresWaterAndGroundBuildings' started at 2026-12-26 07:07:10.906
+
+Test Case 'Phase4MechanismTests.testAirUnitIgnoresWaterAndGroundBuildings' passed (0.021 seconds)
+
+Test Case 'Phase4MechanismTests.testCloakPermanentCloakAndEmpReveal' started at 2026-12-26 07:07:10.927
+
+Test Case 'Phase4MechanismTests.testCloakPermanentCloakAndEmpReveal' passed (0.026 seconds)
+
+Test Case 'Phase4MechanismTests.testCreepSpeedRuleIsZergGroundOnly' started at 2026-12-26 07:07:10.953
+
+Test Case 'Phase4MechanismTests.testCreepSpeedRuleIsZergGroundOnly' passed (0.033 seconds)
+
+Test Case 'Phase4MechanismTests.testDetectionRangeAndVisibilityHold' started at 2026-12-26 07:07:10.986
+
+Test Case 'Phase4MechanismTests.testDetectionRangeAndVisibilityHold' passed (0.015 seconds)
+
+Test Case 'Phase4MechanismTests.testHighGroundCombatRangeAndMeleeBlock' started at 2026-12-26 07:07:11.001
+
+Test Case 'Phase4MechanismTests.testHighGroundCombatRangeAndMeleeBlock' passed (0.044 seconds)
+
+Test Case 'Phase4MechanismTests.testHighGroundDamageBonusRule' started at 2026-12-26 07:07:11.046
+
+Test Case 'Phase4MechanismTests.testHighGroundDamageBonusRule' passed (0.124 seconds)
+
+Test Case 'Phase4MechanismTests.testHighGroundMovementCliffAndRamp' started at 2026-12-26 07:07:11.169
+
+Test Case 'Phase4MechanismTests.testHighGroundMovementCliffAndRamp' passed (0.011 seconds)
+
+Test Case 'Phase4MechanismTests.testMapRulesLoadingAndValidation' started at 2026-12-26 07:07:11.180
+
+Test Case 'Phase4MechanismTests.testMapRulesLoadingAndValidation' passed (0.002 seconds)
+
+Test Case 'Phase4MechanismTests.testResourceDepletionAndAutoRetarget' started at 2026-12-26 07:07:11.181
+
+Test Case 'Phase4MechanismTests.testResourceDepletionAndAutoRetarget' passed (0.074 seconds)
+
+Test Case 'Phase4MechanismTests.testSplashFalloffAndFriendlyFireRule' started at 2026-12-26 07:07:11.255
+
+Test Case 'Phase4MechanismTests.testSplashFalloffAndFriendlyFireRule' passed (0.029 seconds)
+
+Test Case 'Phase4MechanismTests.testStatusEffectsInteractWithPhase4Mechanics' started at 2026-12-26 07:07:11.284
+
+Test Case 'Phase4MechanismTests.testStatusEffectsInteractWithPhase4Mechanics' passed (0.012 seconds)
+
+Test Case 'Phase4MechanismTests.testTransportCapacityAndDestroyedReleasesPassengers' started at 2026-12-26 07:07:11.295
+
+Test Case 'Phase4MechanismTests.testTransportCapacityAndDestroyedReleasesPassengers' passed (0.012 seconds)
+
+Test Case 'Phase4MechanismTests.testTransportLoadUnloadAndAirDrop' started at 2026-12-26 07:07:11.307
+
+Test Case 'Phase4MechanismTests.testTransportLoadUnloadAndAirDrop' passed (0.015 seconds)
+
+Test Suite 'Phase4MechanismTests' passed at 2026-12-26 07:07:11.322
+
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.42 (0.42) seconds
+
+Test Suite 'Phase5ComprehensiveTests' started at 2026-12-26 07:07:11.323
+
+Test Case 'Phase5ComprehensiveTests.testAICombatDeterminismAndReset' started at 2026-12-26 07:07:11.323
+
+Test Case 'Phase5ComprehensiveTests.testAICombatDeterminismAndReset' passed (4.252 seconds)
+
+Test Case 'Phase5ComprehensiveTests.testAIvsAIHardMatch' started at 2026-12-26 07:07:15.574
+
+Test Case 'Phase5ComprehensiveTests.testAIvsAIHardMatch' passed (31.07 seconds)
+
+Test Case 'Phase5ComprehensiveTests.testAllThreeRacesAIFullLoop' started at 2026-12-26 07:07:46.645
+
+Test Case 'Phase5ComprehensiveTests.testAllThreeRacesAIFullLoop' passed (38.741 seconds)
+
+Test Case 'Phase5ComprehensiveTests.testDifficultyHierarchyInSameScenario' started at 2026-12-26 07:08:25.386
+
+Test Case 'Phase5ComprehensiveTests.testDifficultyHierarchyInSameScenario' passed (14.355 seconds)
+
+Test Suite 'Phase5ComprehensiveTests' passed at 2026-12-26 07:08:39.740
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 88.418 (88.418) seconds
+
+Test Suite 'Phase5MechanismTests' started at 2026-12-26 07:08:39.740
+
+Test Case 'Phase5MechanismTests.testAIConstructsBuildingsInOrder' started at 2026-12-26 07:08:39.740
+
+Test Case 'Phase5MechanismTests.testAIConstructsBuildingsInOrder' passed (2.562 seconds)
+
+Test Case 'Phase5MechanismTests.testAIDefendsBaseWhenEnemyApproaches' started at 2026-12-26 07:08:42.302
+
+Test Case 'Phase5MechanismTests.testAIDefendsBaseWhenEnemyApproaches' passed (0.038 seconds)
+
+Test Case 'Phase5MechanismTests.testAIDeterminismAcrossIdenticalRuns' started at 2026-12-26 07:08:42.340
+
+Test Case 'Phase5MechanismTests.testAIDeterminismAcrossIdenticalRuns' passed (1.369 seconds)
+
+Test Case 'Phase5MechanismTests.testAIExpandsToDistantMineralNode' started at 2026-12-26 07:08:43.709
+
+Test Case 'Phase5MechanismTests.testAIExpandsToDistantMineralNode' passed (8.28 seconds)
+
+Test Case 'Phase5MechanismTests.testAIGathersResourcesIndependently' started at 2026-12-26 07:08:51.989
+
+Test Case 'Phase5MechanismTests.testAIGathersResourcesIndependently' passed (0.1 seconds)
+
+Test Case 'Phase5MechanismTests.testAILaunchesAttackWithSufficientArmy' started at 2026-12-26 07:08:52.089
+
+Test Case 'Phase5MechanismTests.testAILaunchesAttackWithSufficientArmy' passed (0.115 seconds)
+
+Test Case 'Phase5MechanismTests.testAIResearchesUpgradesOnMediumAndHard' started at 2026-12-26 07:08:52.204
+
+Test Case 'Phase5MechanismTests.testAIResearchesUpgradesOnMediumAndHard' passed (8.111 seconds)
+
+Test Case 'Phase5MechanismTests.testAIRespectsSupplyAndExpandsSupplyCap' started at 2026-12-26 07:09:00.315
+
+Test Case 'Phase5MechanismTests.testAIRespectsSupplyAndExpandsSupplyCap' passed (0.758 seconds)
+
+Test Case 'Phase5MechanismTests.testAIStateCodableRoundTripAndFingerprint' started at 2026-12-26 07:09:01.073
+
+Test Case 'Phase5MechanismTests.testAIStateCodableRoundTripAndFingerprint' passed (0.28 seconds)
+
+Test Case 'Phase5MechanismTests.testAITrainsWorkersAndCombatUnits' started at 2026-12-26 07:09:01.353
+
+Test Case 'Phase5MechanismTests.testAITrainsWorkersAndCombatUnits' passed (3.034 seconds)
+
+Test Case 'Phase5MechanismTests.testBuildPlanForAllRaces' started at 2026-12-26 07:09:04.387
+
+Test Case 'Phase5MechanismTests.testBuildPlanForAllRaces' passed (0.014 seconds)
+
+Test Case 'Phase5MechanismTests.testDifficultyParametersAndRegistration' started at 2026-12-26 07:09:04.401
+
+Test Case 'Phase5MechanismTests.testDifficultyParametersAndRegistration' passed (0.013 seconds)
+
+Test Suite 'Phase5MechanismTests' passed at 2026-12-26 07:09:04.414
+
+	 Executed 12 tests, with 0 failures (0 unexpected) in 24.673 (24.673) seconds
+
+Test Suite 'Phase6ComprehensiveTests' started at 2026-12-26 07:09:04.414
+
+Test Case 'Phase6ComprehensiveTests.testCampaignLoadsAllLevelsAndRejectsInvalid' started at 2026-12-26 07:09:04.414
+
+Test Case 'Phase6ComprehensiveTests.testCampaignLoadsAllLevelsAndRejectsInvalid' passed (0.052 seconds)
+
+Test Case 'Phase6ComprehensiveTests.testMission01EndToEnd' started at 2026-12-26 07:09:04.467
+
+Test Case 'Phase6ComprehensiveTests.testMission01EndToEnd' passed (0.601 seconds)
+
+Test Case 'Phase6ComprehensiveTests.testMission02EndToEnd' started at 2026-12-26 07:09:05.068
+
+Test Case 'Phase6ComprehensiveTests.testMission02EndToEnd' passed (0.099 seconds)
+
+Test Case 'Phase6ComprehensiveTests.testMission03WithAIAndSaveRestore' started at 2026-12-26 07:09:05.166
+
+Test Case 'Phase6ComprehensiveTests.testMission03WithAIAndSaveRestore' passed (1.003 seconds)
+
+Test Case 'Phase6ComprehensiveTests.testPhase6DeterminismAndCodableRoundTrip' started at 2026-12-26 07:09:06.170
+
+Test Case 'Phase6ComprehensiveTests.testPhase6DeterminismAndCodableRoundTrip' passed (1.34 seconds)
+
+Test Suite 'Phase6ComprehensiveTests' passed at 2026-12-26 07:09:07.509
+
+	 Executed 5 tests, with 0 failures (0 unexpected) in 3.095 (3.095) seconds
+
+Test Suite 'Phase6MechanismTests' started at 2026-12-26 07:09:07.509
+
+Test Case 'Phase6MechanismTests.testFogHighGroundSightBonus' started at 2026-12-26 07:09:07.509
+
+Test Case 'Phase6MechanismTests.testFogHighGroundSightBonus' passed (0.01 seconds)
+
+Test Case 'Phase6MechanismTests.testFogRevealRegionAction' started at 2026-12-26 07:09:07.520
+
+Test Case 'Phase6MechanismTests.testFogRevealRegionAction' passed (0.132 seconds)
+
+Test Case 'Phase6MechanismTests.testFogVisibleAndExploredCells' started at 2026-12-26 07:09:07.652
+
+Test Case 'Phase6MechanismTests.testFogVisibleAndExploredCells' passed (0.012 seconds)
+
+Test Case 'Phase6MechanismTests.testMapMetadataLoadingAndValidation' started at 2026-12-26 07:09:07.664
+
+Test Case 'Phase6MechanismTests.testMapMetadataLoadingAndValidation' passed (0.003 seconds)
+
+Test Case 'Phase6MechanismTests.testObjectiveCollectAndSurviveVictory' started at 2026-12-26 07:09:07.667
+
+Test Case 'Phase6MechanismTests.testObjectiveCollectAndSurviveVictory' passed (0.013 seconds)
+
+Test Case 'Phase6MechanismTests.testObjectiveDestroyAllAndControlRegion' started at 2026-12-26 07:09:07.680
+
+Test Case 'Phase6MechanismTests.testObjectiveDestroyAllAndControlRegion' passed (0.019 seconds)
+
+Test Case 'Phase6MechanismTests.testSaveEncodeDecodeRoundTripAndValidation' started at 2026-12-26 07:09:07.699
+
+Test Case 'Phase6MechanismTests.testSaveEncodeDecodeRoundTripAndValidation' passed (0.03 seconds)
+
+Test Case 'Phase6MechanismTests.testTriggerConditionsGating' started at 2026-12-26 07:09:07.729
+
+Test Case 'Phase6MechanismTests.testTriggerConditionsGating' passed (0.01 seconds)
+
+Test Case 'Phase6MechanismTests.testTriggerEnteredRegionAndUnitFilter' started at 2026-12-26 07:09:07.739
+
+Test Case 'Phase6MechanismTests.testTriggerEnteredRegionAndUnitFilter' passed (0.023 seconds)
+
+Test Case 'Phase6MechanismTests.testTriggerOnStartAndFlags' started at 2026-12-26 07:09:07.762
+
+Test Case 'Phase6MechanismTests.testTriggerOnStartAndFlags' passed (0.029 seconds)
+
+Test Case 'Phase6MechanismTests.testTriggerOnTickPeriodic' started at 2026-12-26 07:09:07.791
+
+Test Case 'Phase6MechanismTests.testTriggerOnTickPeriodic' passed (0.011 seconds)
+
+Test Case 'Phase6MechanismTests.testTriggerUnitDestroyedAndResourcesReached' started at 2026-12-26 07:09:07.802
+
+Test Case 'Phase6MechanismTests.testTriggerUnitDestroyedAndResourcesReached' passed (0.012 seconds)
+
+Test Suite 'Phase6MechanismTests' passed at 2026-12-26 07:09:07.814
+
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.304 (0.304) seconds
+
+Test Suite 'Phase8MechanismTests' started at 2026-12-26 07:09:07.814
+
+Test Case 'Phase8MechanismTests.testAIFogOfWarInformationMasking' started at 2026-12-26 07:09:07.814
+
+Test Case 'Phase8MechanismTests.testAIFogOfWarInformationMasking' passed (0.938 seconds)
+
+Test Case 'Phase8MechanismTests.testCorruptedSaveRecovery' started at 2026-12-26 07:09:08.752
+
+Test Case 'Phase8MechanismTests.testCorruptedSaveRecovery' passed (0.002 seconds)
+
+Test Case 'Phase8MechanismTests.testOccupancyIndexEquivalenceAndSpeedup' started at 2026-12-26 07:09:08.755
+
+[PERF] occupancy: linear=0.2182s index=0.0114s (queries=500, placements=169)
+
+Test Case 'Phase8MechanismTests.testOccupancyIndexEquivalenceAndSpeedup' passed (0.232 seconds)
+
+Test Case 'Phase8MechanismTests.testPendingBuildingsPreventSameTickOverlap' started at 2026-12-26 07:09:08.987
+
+Test Case 'Phase8MechanismTests.testPendingBuildingsPreventSameTickOverlap' passed (0.012 seconds)
+
+Test Suite 'Phase8MechanismTests' passed at 2026-12-26 07:09:08.999
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 1.185 (1.185) seconds
+
+Test Suite 'Phase8StressTests' started at 2026-12-26 07:09:08.999
+
+Test Case 'Phase8StressTests.testCrossPlatformVectorDeterminism' started at 2026-12-26 07:09:08.999
+
+Test Case 'Phase8StressTests.testCrossPlatformVectorDeterminism' passed (0.137 seconds)
+
+Test Case 'Phase8StressTests.testInvalidInputsDoNotCorruptState' started at 2026-12-26 07:09:09.136
+
+Test Case 'Phase8StressTests.testInvalidInputsDoNotCorruptState' passed (0.019 seconds)
+
+Test Case 'Phase8StressTests.testLargeBattleVitalsAndDeterminism' started at 2026-12-26 07:09:09.155
+
+[PERF] large battle: 120 units x 300 ticks = 1.819s, alive=120
+
+Test Case 'Phase8StressTests.testLargeBattleVitalsAndDeterminism' passed (4.168 seconds)
+
+Test Case 'Phase8StressTests.testLongRunTwoHardAIsAndSaveRoundTrip' started at 2026-12-26 07:09:13.323
+
+[PERF] long-run: 2 hard AIs x 1200 ticks = 2.123s, entities=12
+
+Test Case 'Phase8StressTests.testLongRunTwoHardAIsAndSaveRoundTrip' passed (4.419 seconds)
+
+Test Suite 'Phase8StressTests' passed at 2026-12-26 07:09:17.742
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 8.742 (8.742) seconds
+
+Test Suite 'SimulationTests' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testConfigurationValidation' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testConfigurationValidation' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testNegativeElapsedIgnored' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testNegativeElapsedIgnored' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testPauseAndResume' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testPauseAndResume' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testReset' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testReset' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testTickAdvanceByElapsedTime' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testTickAdvanceByElapsedTime' passed (0.0 seconds)
+
+Test Case 'SimulationTests.testTickAdvanceExplicit' started at 2026-12-26 07:09:17.742
+
+Test Case 'SimulationTests.testTickAdvanceExplicit' passed (0.0 seconds)
+
+Test Suite 'SimulationTests' passed at 2026-12-26 07:09:17.743
+
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'SpatialTests' started at 2026-12-26 07:09:17.743
+
+Test Case 'SpatialTests.testBuildingFootprintMultipleCells' started at 2026-12-26 07:09:17.743
+
+Test Case 'SpatialTests.testBuildingFootprintMultipleCells' passed (0.001 seconds)
+
+Test Case 'SpatialTests.testCanPlaceCombined' started at 2026-12-26 07:09:17.744
+
+Test Case 'SpatialTests.testCanPlaceCombined' passed (0.0 seconds)
+
+Test Case 'SpatialTests.testCollisionBetweenPlacements' started at 2026-12-26 07:09:17.744
+
+Test Case 'SpatialTests.testCollisionBetweenPlacements' passed (0.116 seconds)
+
+Test Case 'SpatialTests.testFitsInBounds' started at 2026-12-26 07:09:17.860
+
+Test Case 'SpatialTests.testFitsInBounds' passed (0.0 seconds)
+
+Test Case 'SpatialTests.testFootprintValidation' started at 2026-12-26 07:09:17.860
+
+Test Case 'SpatialTests.testFootprintValidation' passed (0.0 seconds)
+
+Test Case 'SpatialTests.testTerrainPassableCheck' started at 2026-12-26 07:09:17.860
+
+Test Case 'SpatialTests.testTerrainPassableCheck' passed (0.0 seconds)
+
+Test Case 'SpatialTests.testUnitFootprintOneCell' started at 2026-12-26 07:09:17.861
+
+Test Case 'SpatialTests.testUnitFootprintOneCell' passed (0.0 seconds)
+
+Test Suite 'SpatialTests' passed at 2026-12-26 07:09:17.861
+
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.118 (0.118) seconds
+
+Test Suite 'StateTests' started at 2026-12-26 07:09:17.861
+
+Test Case 'StateTests.testEntityCreation' started at 2026-12-26 07:09:17.861
+
+Test Case 'StateTests.testEntityCreation' passed (0.0 seconds)
+
+Test Case 'StateTests.testEntityIDUniqueWithInjectedEntities' started at 2026-12-26 07:09:17.861
+
+Test Case 'StateTests.testEntityIDUniqueWithInjectedEntities' passed (0.0 seconds)
+
+Test Case 'StateTests.testGameStateInitialization' started at 2026-12-26 07:09:17.861
+
+Test Case 'StateTests.testGameStateInitialization' passed (0.0 seconds)
+
+Test Case 'StateTests.testPlayerInitialization' started at 2026-12-26 07:09:17.861
+
+Test Case 'StateTests.testPlayerInitialization' passed (0.0 seconds)
+
+Test Suite 'StateTests' passed at 2026-12-26 07:09:17.862
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'TerrainTests' started at 2026-12-26 07:09:17.862
+
+Test Case 'TerrainTests.testAllTerrainTypesDecodable' started at 2026-12-26 07:09:17.862
+
+Test Case 'TerrainTests.testAllTerrainTypesDecodable' passed (0.0 seconds)
+
+Test Case 'TerrainTests.testElevationLevels' started at 2026-12-26 07:09:17.862
+
+Test Case 'TerrainTests.testElevationLevels' passed (0.0 seconds)
+
+Test Case 'TerrainTests.testPassabilityByType' started at 2026-12-26 07:09:17.862
+
+Test Case 'TerrainTests.testPassabilityByType' passed (0.0 seconds)
+
+Test Case 'TerrainTests.testVisionInfoReserved' started at 2026-12-26 07:09:17.862
+
+Test Case 'TerrainTests.testVisionInfoReserved' passed (0.0 seconds)
+
+Test Suite 'TerrainTests' passed at 2026-12-26 07:09:17.862
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+
+Test Suite 'Debug-windows-x86_64.xctest' passed at 2026-12-26 07:09:17.862
+
+	 Executed 159 tests, with 0 failures (0 unexpected) in 133.012 (133.012) seconds
+
+Test Suite 'All tests' passed at 2026-12-26 07:09:17.862
+
+	 Executed 159 tests, with 0 failures (0 unexpected) in 133.012 (133.012) seconds
+
+鈼?Test run started.
+
+鈫?Testing Library Version: 6.4.3 (ba0861fb203553c)
+
+鈫?Target Platform: x86_64-unknown-windows-msvc
+
+鈭?Test run with 0 tests in 0 suites passed after 0.004 seconds.
+
+
+=== TEST PASSED ===

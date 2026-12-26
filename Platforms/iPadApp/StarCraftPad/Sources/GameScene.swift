@@ -106,20 +106,21 @@ final class GameScene: SKScene, SceneRendering {
         }
         overlayLayer.removeAllChildren()
         for overlay in snapshot.overlays {
+            // 原版 SC1 惯例：攻击标记始终为红色；其余覆盖层有效青色/无效红色。
+            let isAttack = overlay.kind == .attackMarker
+            let color: SKColor = isAttack ? .red : (overlay.valid ? .cyan : .red)
             if let rect = overlay.rect {
                 let p = toScene(ScreenPoint(x: rect.minX, y: rect.minY))
                 let shape = SKShapeNode(rect: CGRect(x: p.x, y: p.y - rect.height,
                                                      width: rect.width, height: rect.height))
-                shape.strokeColor = overlay.valid ? .cyan : .red
+                shape.strokeColor = color
                 shape.lineWidth = 1.5
-                shape.fillColor = overlay.valid
-                    ? SKColor.cyan.withAlphaComponent(0.10)
-                    : SKColor.red.withAlphaComponent(0.10)
+                shape.fillColor = color.withAlphaComponent(0.10)
                 overlayLayer.addChild(shape)
             }
             if let pos = overlay.position {
                 let marker = SKShapeNode(circleOfRadius: max(4, tile * 0.35))
-                marker.strokeColor = overlay.valid ? .cyan : .red
+                marker.strokeColor = color
                 marker.fillColor = .clear
                 marker.lineWidth = 2
                 marker.position = toScene(snapshot.camera.screen(for: pos))
@@ -263,7 +264,7 @@ final class GameScene: SKScene, SceneRendering {
     private func animationColor(_ kind: AnimationKind) -> SKColor {
         switch kind {
         case .explosion: return .orange
-        case .attackFlash, .attackMarker: return .red
+        case .attackFlash: return .red
         case .moveMarker: return .cyan
         case .spawn, .buildProgress: return .green
         case .abilityEffect, .alertRing: return .purple
