@@ -1,0 +1,20 @@
+{
+  "name": "test_map_01",
+  "width": 16,
+  "height": 12,
+  "tileWorldSize": 1.0,
+  "defaultTerrain": "plain",
+  "overrides": [
+    { "x": 0,  "y": 0,  "terrain": "wall" },
+    { "x": 15, "y": 11, "terrain": "wall" },
+    { "x": 5,  "y": 3,  "terrain": "water" },
+    { "x": 6,  "y": 3,  "terrain": "water" },
+    { "x": 7,  "y": 3,  "terrain": "wall" },
+    { "x": 4,  "y": 8,  "terrain": "highGround" },
+    { "x": 4,  "y": 9,  "terrain": "highGround" },
+    { "x": 5,  "y": 8,  "terrain": "highGround" },
+    { "x": 5,  "y": 9,  "terrain": "highGround" },
+    { "x": 10, "y": 5,  "terrain": "lowGround" },
+    { "x": 11, "y": 5,  "terrain": "lowGround" }
+  ]
+}

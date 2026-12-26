@@ -78,10 +78,41 @@ jobs:
             build.log
           if-no-files-found: warn
 
+      - name: Verify and stage simulator app bundle
+        if: success()
+        run: |
+          set -euo pipefail
+          PRODUCTS_DIR="$RUNNER_TEMP/StarCraftDerivedData/Build/Products/Debug-iphonesimulator"
+          APP_PATH="$PRODUCTS_DIR/StarCraftPad.app"
+          echo "=== xcodebuild products dir ==="
+          ls -la "$PRODUCTS_DIR"
+          echo "=== Generated .app bundles ==="
+          find "$PRODUCTS_DIR" -maxdepth 1 -type d -name '*.app' -print
+          echo "=== Expected .app path ==="
+          echo "$APP_PATH"
+          # Required bundle checks before upload
+          test -d "$APP_PATH"
+          test -f "$APP_PATH/Info.plist"
+          test -f "$APP_PATH/StarCraftPad"
+          echo "=== Bundle contents ==="
+          ls -la "$APP_PATH"
+          # upload-artifact@v4 strips the specified directory root, so upload the
+          # parent staging directory to keep StarCraftPad.app/ in the artifact.
+          STAGE_DIR="$RUNNER_TEMP/StarCraftArtifactStage"
+          rm -rf "$STAGE_DIR"
+          mkdir -p "$STAGE_DIR"
+          ditto "$APP_PATH" "$STAGE_DIR/StarCraftPad.app"
+          test -d "$STAGE_DIR/StarCraftPad.app"
+          test -f "$STAGE_DIR/StarCraftPad.app/Info.plist"
+          test -f "$STAGE_DIR/StarCraftPad.app/StarCraftPad"
+          echo "=== Staged artifact root ==="
+          ls -la "$STAGE_DIR"
+
       - name: Upload simulator app
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: StarCraft-iPad-Simulator-App
-          path: ${{ runner.temp }}/StarCraftDerivedData/Build/Products/Debug-iphonesimulator/StarCraftPad.app
+          path: ${{ runner.temp }}/StarCraftArtifactStage
+          include-hidden-files: true
           if-no-files-found: error
