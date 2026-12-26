@@ -22,16 +22,16 @@
 
 /* Begin PBXFileReference section */
 		A1000000000000000000004 /* StarCraftPad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarCraftPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A1000000000000000000005 /* StarCraftPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPadApp.swift; sourceTree = "<group>"; };
-		A1000000000000000000006 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		A1000000000000000000007 /* RenderProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderProtocol.swift; sourceTree = "<group>"; };
-		A1000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		A1000000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A1000000000000000000031 /* GameHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHost.swift; sourceTree = "<group>"; };
-		A1000000000000000000032 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
-		A1000000000000000000033 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
-		A1000000000000000000034 /* MapCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapCanvasView.swift; sourceTree = "<group>"; };
-		A1000000000000000000036 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Data; path = ../../../Data; sourceTree = "<group>"; };
+		A1000000000000000000005 /* StarCraftPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/Sources/StarCraftPadApp.swift; sourceTree = "<group>"; };
+		A1000000000000000000006 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/Sources/ContentView.swift; sourceTree = "<group>"; };
+		A1000000000000000000007 /* RenderProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/RenderAPI/RenderProtocol.swift; sourceTree = "<group>"; };
+		A1000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = StarCraftPad/Resources/Info.plist; sourceTree = "<group>"; };
+		A1000000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = StarCraftPad/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		A1000000000000000000031 /* GameHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/Sources/GameHost.swift; sourceTree = "<group>"; };
+		A1000000000000000000032 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/Sources/AudioEngine.swift; sourceTree = "<group>"; };
+		A1000000000000000000033 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/Sources/GameScene.swift; sourceTree = "<group>"; };
+		A1000000000000000000034 /* MapCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarCraftPad/Sources/MapCanvasView.swift; sourceTree = "<group>"; };
+		A1000000000000000000036 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Data; path = ../../Data; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -121,8 +121,8 @@
 			);
 			mainGroup = A1000000000000000000002;
 			packageReferences = (
-				A100000000000000000001B /* XCLocalSwiftPackageReference "../../../SharedCore" */,
-				A1000000000000000000037 /* XCLocalSwiftPackageReference "../../SharedPresentation" */,
+				A100000000000000000001B /* XCLocalSwiftPackageReference "../../SharedCore" */,
+				A1000000000000000000037 /* XCLocalSwiftPackageReference "../SharedPresentation" */,
 			);
 			productRefGroup = A1000000000000000000003 /* Products */;
 			projectDirPath = "";
@@ -163,25 +163,25 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		A100000000000000000001B /* XCLocalSwiftPackageReference "../../../SharedCore" */ = {
+		A100000000000000000001B /* XCLocalSwiftPackageReference "../../SharedCore" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../../SharedCore";
+			relativePath = "../../SharedCore";
 		};
-		A1000000000000000000037 /* XCLocalSwiftPackageReference "../../SharedPresentation" */ = {
+		A1000000000000000000037 /* XCLocalSwiftPackageReference "../SharedPresentation" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../SharedPresentation";
+			relativePath = "../SharedPresentation";
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		A100000000000000000000B /* SharedCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A100000000000000000001B /* XCLocalSwiftPackageReference "../../../SharedCore" */;
+			package = A100000000000000000001B /* XCLocalSwiftPackageReference "../../SharedCore" */;
 			productName = SharedCore;
 		};
 		A1000000000000000000035 /* SharedPresentation */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A1000000000000000000037 /* XCLocalSwiftPackageReference "../../SharedPresentation" */;
+			package = A1000000000000000000037 /* XCLocalSwiftPackageReference "../SharedPresentation" */;
 			productName = SharedPresentation;
 		};
 /* End XCSwiftPackageProductDependency section */

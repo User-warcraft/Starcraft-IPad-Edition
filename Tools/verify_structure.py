@@ -55,18 +55,27 @@ for base, _, files in os.walk(data_root):
                 checks += 1
 
 # Xcode 工程引用的本地文件存在
+# 基准语义（2026-12-26 依 GitHub Actions 实错修正）：
+#   SRCROOT = .xcodeproj 所在目录（即 proj_dir 的父目录 Platforms/iPadApp/）。
+#   XCLocalSwiftPackageReference.relativePath、主组 "<group>" 文件引用均相对 SRCROOT 解析。
 pbx = os.path.join(ROOT, 'Platforms', 'iPadApp', 'StarCraftPad.xcodeproj', 'project.pbxproj')
 proj_dir = os.path.dirname(pbx)
+srcroot = os.path.dirname(proj_dir)
 pbx_text = open(pbx, encoding='utf-8').read()
 ids = set(re.findall(r'^\s*(A[0-9A-F]{22})\s*(?:/\*|=\s*\{)', pbx_text, re.M))
 used = set(re.findall(r'\b(A[0-9A-F]{22})\b', pbx_text))
 check(used <= ids, f'pbxproj 存在未定义对象引用: {sorted(used - ids)}')
 for rel in re.findall(r'relativePath = "([^"]+)"', pbx_text):
-    resolved = os.path.normpath(os.path.join(proj_dir, rel))
+    resolved = os.path.normpath(os.path.join(srcroot, rel))
     check(os.path.exists(resolved), f'SwiftPM 本地包路径不存在: {rel} -> {resolved}')
-for rel in re.findall(r'path = (\.\./[^;]+); sourceTree = "<group>"', pbx_text):
-    resolved = os.path.normpath(os.path.join(proj_dir, rel))
-    check(os.path.exists(resolved), f'Xcode 资源路径不存在: {rel} -> {resolved}')
+# 主组 "<group>" 文件引用：裸文件名或含目录前缀都相对 SRCROOT；逐条校验存在性。
+_group_refs = re.findall(
+    r'path = ([^;]+); (?:name = [^;]+; )?sourceTree = "<group>"', pbx_text)
+for rel in _group_refs:
+    if rel.startswith('$(') or rel == 'StarCraftPad.app':
+        continue  # 构建变量或 BUILT_PRODUCTS_DIR 产物，不做磁盘校验
+    resolved = os.path.normpath(os.path.join(srcroot, rel))
+    check(os.path.exists(resolved), f'Xcode 文件引用不存在: {rel} -> {resolved}')
 
 # Apple 源文件括号配平
 app_dir = os.path.join(ROOT, 'Platforms', 'iPadApp', 'StarCraftPad')
